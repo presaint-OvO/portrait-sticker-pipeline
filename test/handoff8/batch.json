@@ -1,0 +1,21 @@
+{
+  "people": {
+    "p0001": "09e44ce5175dcd7c88951e4a53824c22c956f913fc45f8eef4a79b7f5d14478e",
+    "p0002": "ac124e3c1b07cf466d32c5bc1e087fe63bd467e92670907142b27813021f5235",
+    "p0003": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44",
+    "p0004": "1d54872c1e58d5cbb677c93543e46d620e081922a18497efa76d95a746a05823",
+    "p0005": "ae5072e5f766eba26e57bf874a527d6da5d0fcbc0e1967579dd95bb3b8ba3193",
+    "p0006": "6d75ad8d5f471e8d364c0d11a083b0e87d4c4f81662802a07054a7fc0c39004b",
+    "p0007": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5",
+    "p0008": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3"
+  },
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "retry_policy": {
+    "last_version": 5,
+    "change_seed_at": 4,
+    "provisional_anchor": true,
+    "seed_method": "source-kind-parent-v1"
+  },
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "max_versions": 5
+}
