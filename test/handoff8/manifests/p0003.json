@@ -1,0 +1,78 @@
+{
+  "pid": "p0003",
+  "source_sha256": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44",
+  "photo_sha256": "2327f1dac0a291bc7f75f075c8821c1ba019ee79e50e0e80b038b94b887af8c3",
+  "anchor_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "anchor_version": 2,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 1,
+      "sha256": "aabe7fc98c0416c8adcb8c683d4398d5e4c19808934cc94ad751ab1a8ed8d928"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "6f5a3a36a2cd3b99dfc65f4b5f2035eab2ef975453b3d76483c5e8d8d89c036f"
+    },
+    "angry": {
+      "version": 2,
+      "sha256": "b07a9de95d94a95a2710c6b31dcdde99f0991c66e4e4283f08475dc38bf497ab"
+    },
+    "loving": {
+      "version": 2,
+      "sha256": "e1b5b1ee9e59efb8430cfb5d10ee47375ffe7a3a5bd9eda86581586b740f7643"
+    },
+    "shy": {
+      "version": 1,
+      "sha256": "a84bff1a02c5abcf6252d1c2907431e358409cc8ff8d1e6b4b01c8e3f718c852"
+    },
+    "surprised": {
+      "version": 1,
+      "sha256": "94dd3ca056c998b72e60cd45c0d2055889de04198b18f57390a4443052df8d4c"
+    },
+    "confused": {
+      "version": 1,
+      "sha256": "7e87cacf90b3d6e210c4e97715135a032ca97831af82b8b32d217baee1a484f8"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "8f22ba214e9b4f8f40c46fdc4c8a0c527f97254bdff6a140750e68580eedca98"
+    },
+    "proud": {
+      "version": 4,
+      "sha256": "b184d6d5dea74c6948248fdc872b82273dacd8b451d7b606722903e34341eb6a",
+      "status": "未通过",
+      "reason": "未通过 · 第4版与锚点的脸型、发型、耳机及服饰一致，均无眼镜。双眼微眯，虹膜及自然高光可辨，扬眉配合不对称嘴角，得意感比前三版明确。右侧两颗黄色四尖闪星内部均无黑线，较第5版少了离散灰线。主体底边完整，但头顶及两颗闪星外围缺少清晰连续的贴纸白边，仍未通过。"
+    },
+    "emotionally_touched": {
+      "version": 1,
+      "sha256": "043480acf01b4ce2e977ab90bf5aaeb4b90cf669b278260bb02c9c76475609ee"
+    },
+    "kissing": {
+      "version": 1,
+      "sha256": "bd48f8580f11aa66b3f32a9998473502bb525269360fc957c606013c8c65ba13"
+    },
+    "upset": {
+      "version": 1,
+      "sha256": "844b3fcc02aa3b620ec4f11289679f8fc2ba1016eb98151d88dc3d8b90a0c4ed"
+    },
+    "thinking": {
+      "version": 1,
+      "sha256": "7d12ccd27cf932cbb152996ab4dc9b6f73771ea6d4c51e2ed4fdfc477a07824a"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "1674ea6f0d57002c7ffca5fede42f018f49ece7dc295372a0e7feea3b7439a83"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "b88ac0766eaea6b7f259ec759a23f4066d64f06f1c1d7250ec8f3d37a033d1ba"
+    }
+  },
+  "status": "未通过",
+  "unpassed": [
+    "proud"
+  ],
+  "sheet_sha256": "7275734d4c6b089ee493feceee0439c5ba29a67a73c8e8bbd46356da8aee5fa7"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "neutral",
+  "prompt": "A person with light skin. Man with short dark hair, slightly messy, light blue background. Wearing green t-shirt with \"UNTAPPED UTRD\" text, black and white striped sleeves. Plain green crewneck with a thin silver necklace. Worn headphones on head, black cord. No facial hair. No shoulder straps. Shade the face, ears and neck to match the warmth and depth of the lit cheek in photo 1. Trace the exact head covering, visible forehead, hairline, exposed scalp and part from photo 1. Match the photographed length and density. Keep cropped hair close to the scalp and preserve open temples and sparse areas. Follow the continuous crown contour in the photo and leave all space beyond it clear. Keep the small details visible beside the face, in their original positions. Keep each visible accessory in place, including thin frames. Follow the exact collar and opening, garment layers, shoulder straps and colors from photo 1. Leave the clothing clear of foreground objects and equipment. Finally make a soft anime chibi bust with a very large round head, short neck and tiny tucked shoulders. Close the bottom immediately beneath the collar in one smooth shallow arc. Image 2 supplies delicate ink and soft shading technique only. Use the shapes and colors of photo 1 throughout. Keep the person's age and iris color. Bright layered eyes, relaxed brows. A single short level stroke forms the entire closed mouth on clear skin. Fit the entire silhouette inside a continuous white die-cut rim with white margin on all sides. Faint shadow on completely blank white. The sticker is a single portrait, free of lettering, captions and extra marks.",
+  "source_sha256": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44",
+  "anchor_sha256": null,
+  "style_sha256": "fbb4127177c0bd89a73066d295c105931b89b79d891c7046964b893e366f1624",
+  "workflow_sha256": "3807f5c15eb071dc61ab8aaffd0c2184592b674a9cf99b2ad203b37caab5f15d",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 2,
+  "seed": 822444379945758,
+  "fingerprint": "697356c6a3be2e8dd240be55bd7d82f3d0c5e01aef324ffa2b26a939ecc9d17a",
+  "namespace": "fdff31b029bf4d4cbd29",
+  "framing": {
+    "method": "face",
+    "box": [
+      341,
+      124,
+      1074,
+      857
+    ]
+  },
+  "reference_sha256": "d30a202879439fd84f538394f5e746b85868e17531e145833e0bd9e7e04ba076",
+  "output_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "generation_evidence_sha256": "108fcac98b3db5646366443533db2a87c7f0fef56f74b2c3f2e8b9c53ef44cc8",
+  "cutout_evidence_sha256": "30750c5785a09810060ab33d036588699adcd94f69f090d71eef63fc58150cac",
+  "finished_at": "2026-12-18T09:51:40+00:00"
+}

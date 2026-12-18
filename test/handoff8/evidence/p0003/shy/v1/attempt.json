@@ -1,0 +1,20 @@
+{
+  "kind": "shy",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. A bashful, sweet expression. Lift the inner ends of both brows a little. Keep the eyes soft, open and glancing slightly downward. Preserve the exact original complexion everywhere. Let the existing cheek tone look only a touch warmer under the eyes, barely perceptible. Use just two fine short diagonal strokes on each cheek, tinted a shade warmer and slightly deeper than that person's own skin. Keep the underlying skin fully visible, clear and luminous. A tiny, very shallow upturned closed mouth shows a restrained happy smile. Float one little pink heart in the white margin beyond the right cheek. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44",
+  "anchor_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "dfe9ea62eee72b8f9c536351d0e7530616017db3112cefca6672a9e7580c8395",
+  "namespace": "7d95e260a0e7488e9400",
+  "reference_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "output_sha256": "a84bff1a02c5abcf6252d1c2907431e358409cc8ff8d1e6b4b01c8e3f718c852",
+  "generation_evidence_sha256": "09eb49560fa39ee39a1d224d52cf4de2a33c431b457fc2b37c3648d5fb8bba01",
+  "cutout_evidence_sha256": "409f9bec814b2784c3276c6a24d95f4bd46c12b614dd4465a46ced3ce7af4613",
+  "finished_at": "2026-12-18T09:54:32+00:00"
+}

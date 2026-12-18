@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. Man with short dark hair, slightly messy, light blue background. Wearing green t-shirt with \"UNTAPPED UTRD\" text, black and white striped sleeves. Collar is visible, slightly open. Worn headphones on head, black cord. No facial hair.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "Man with short dark hair, slightly messy, light blue background. Wearing green t-shirt with \"UNTAPPED UTRD\" text, black and white striped sleeves. Collar is visible, slightly open. Worn headphones on head, black cord. No facial hair.",
+  "framing": {
+    "method": "face",
+    "box": [
+      341,
+      124,
+      1074,
+      857
+    ]
+  },
+  "source_sha256": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44"
+}

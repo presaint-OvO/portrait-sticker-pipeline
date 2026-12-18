@@ -1,0 +1,20 @@
+{
+  "kind": "happy",
+  "prompt": "Only edit the eyes, blush and the small mouth opening. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Give this sticker a beaming happy expression. Close both eyes into matching upward arches above pink lifted cheeks. The mouth is a tiny open U, delicately rounded, opening downward from the existing mouth line. The smile fits beneath the original upper edge, behind all existing foreground details. Keep the opening narrow and a little taller than half its width. Show just a thin continuous white strip of upper teeth along the top edge. Deep warm red inside, with a simple coral curve at the base. Retain the original chin details, dry and intact. Float just one little lemon-yellow four-point sparkle in the white space beside the hair. Give it a solid white sticker backing, complete white outline and a soft gray shadow just outside the white edge. Keep exactly the same front-facing chibi, head size, skin tone, hairstyle, age, outfit, accessories, fine linework, white cut edge, subtle shadow and crop. Preserve every foreground contour. Keep both hands outside the frame. Copy the entire outfit unchanged, including every printed letter, word and graphic on the fabric in its exact position. Leave plain clothing plain. Keep the background pure white.",
+  "source_sha256": "43d2376a4e2694095ca7be31471ddc35ca87aac384f55a28519b1ffcccec0c44",
+  "anchor_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "fd7ec2d1665af73a68bc7fbb000d1ffa4cd1f5af36692632ffa7d5ac24028330",
+  "namespace": "4c4f5242b90b45c9973f",
+  "reference_sha256": "61dd576b36ce2b177400a7060f72d785648fb02d7a5e9a6d1adf92c8dfbb5414",
+  "output_sha256": "aabe7fc98c0416c8adcb8c683d4398d5e4c19808934cc94ad751ab1a8ed8d928",
+  "generation_evidence_sha256": "4d85a996754e857e68991f64583bc2b4460333dcf0a2d36a040a9b2307d15fad",
+  "cutout_evidence_sha256": "0b62c3a543ec677e9c8497d7023dfaad92139f8fc24f42d9f218ed157e196492",
+  "finished_at": "2026-12-18T09:54:17+00:00"
+}
