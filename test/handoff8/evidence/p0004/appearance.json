@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. A man with a clean, straight hairline and short, dark hair. He wears a white bucket hat with \"Dickies\" embroidered on the front. The hat sits snugly on his head, covering his forehead. He wears a dark navy polo shirt with a crisp collar, the edges of which are visible. The collar is neatly folded, and the top is buttoned at the neck.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "A man with a clean, straight hairline and short, dark hair. He wears a white bucket hat with \"Dickies\" embroidered on the front. The hat sits snugly on his head, covering his forehead. He wears a dark navy polo shirt with a crisp collar, the edges of which are visible. The collar is neatly folded, and the top is buttoned at the neck.",
+  "framing": {
+    "method": "face",
+    "box": [
+      224,
+      17,
+      470,
+      263
+    ]
+  },
+  "source_sha256": "1d54872c1e58d5cbb677c93543e46d620e081922a18497efa76d95a746a05823"
+}

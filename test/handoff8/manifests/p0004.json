@@ -1,0 +1,78 @@
+{
+  "pid": "p0004",
+  "source_sha256": "1d54872c1e58d5cbb677c93543e46d620e081922a18497efa76d95a746a05823",
+  "photo_sha256": "6fc3519623dcdfd309e754fa1f6dc0c709803cf37d098a441812e6c1231d50b1",
+  "anchor_sha256": "d591b3a277af2b2c9b72edee56873543817a4d09e563e26a3a0d506088d900d4",
+  "anchor_version": 1,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 1,
+      "sha256": "816fcacbf1b1e158bf92b16ff78145e3c826112a6eccadbd4c7a91d55cc3bd46"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "d69347b46ef849b9f260daa89f200533176e6ccf2328bae3a83b71a9e0f85329"
+    },
+    "angry": {
+      "version": 2,
+      "sha256": "0d905973d815a62bf7bdb84859767b411c4db8085e6b89675ee31f93f9e4edd8"
+    },
+    "loving": {
+      "version": 5,
+      "sha256": "fda45a4fef91e67f25fb63f7a6b725d59334f3f376bbdd2d02cf6aad9b82edd2"
+    },
+    "shy": {
+      "version": 1,
+      "sha256": "7ffbfdd5be6d11ad6095287323a781297e04526b942b5ce2ffad5c1b79176a46"
+    },
+    "surprised": {
+      "version": 2,
+      "sha256": "f98591be3a89edb8a2c0a050550ad0f233d7db3895cdee8e954667deb83dac98"
+    },
+    "confused": {
+      "version": 1,
+      "sha256": "5ac7ca2689a424a7ec80b821df523db3b40fb7da3c662a756ea915fcbaa332ee"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "fab31aca455e1e8d336766ef3fd3e216c80f3273c06d4927e65f7ea81aef5202"
+    },
+    "proud": {
+      "version": 4,
+      "sha256": "19c876e00fabce60c3eafe4d8057f920fcdd2cb16bb8ece66b002a32e998f3c7"
+    },
+    "emotionally_touched": {
+      "version": 1,
+      "sha256": "555d6a9a6d1cbbbbf31a3365bbd128ef84aebeeb43e95b7d7a52cbcfe476d5a3"
+    },
+    "kissing": {
+      "version": 1,
+      "sha256": "93cc1df53e2c4b144bbdcf52c2501e15798aa15be2cebcfb2f9126bd2a1cfea7"
+    },
+    "upset": {
+      "version": 1,
+      "sha256": "b9d4bb84a08b38f9ede7b0470961b5d6fa925a193f58249597cc79cea380e6b1"
+    },
+    "thinking": {
+      "version": 3,
+      "sha256": "edaeed5a6228aaf745812df3fdc5ba93ead862b3a73b2c64aa3b14bebc286449",
+      "status": "未通过",
+      "reason": "未通过 · 第3版最接近合格。脸型、圆眼、肤色、帽饰和衣领与锚点一致，无眼镜。正视收眉、短弧嘴和右手托腮能读出思考，手指比第1版自然，外轮廓比第2版干净，也比第4、5版更贴近锚点五官。仍未通过：眉心压得偏重，略显生气；右上两枚空心气泡均缺少清晰完整的贴纸白边。"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "80be38341c8fc4320f51f7063e664da0d0a597c71675c6401324375b170eaddf"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "9337d511fcfa4056096bdab99d21277e90a279691fb69b389e43b41e1f52bd9a"
+    }
+  },
+  "status": "未通过",
+  "unpassed": [
+    "thinking"
+  ],
+  "sheet_sha256": "6bf6de1b7aed1d1af6a127532230c9c85d93ac4422ac12a9c6f49442ec77f63b"
+}

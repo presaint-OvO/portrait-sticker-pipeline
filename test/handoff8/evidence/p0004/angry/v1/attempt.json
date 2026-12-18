@@ -1,0 +1,20 @@
+{
+  "kind": "angry",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Give the face a cute, stubborn scowl. Pull the inner brows low and close. Slant the upper lids inward and down over round, open eyes, keeping both pupils distinct. Replace just the mouth with a simple flat icon of a horizontal snow-white block of gritted teeth with rounded corners, a shallow horizontal seam and slightly lowered ends. Keep the surrounding skin uniformly smooth, blank and unmarked. No smile or under-eye lines. Add one tiny light coral-red comic anger burst behind the cutout, peeking out from its upper right edge. Treat the person and its broad white sticker outline as the topmost layer. The hair and its white rim are intact, masking the innermost red tip. A plain single-color light coral center continues into uneven sharp tips, with rounded inward curves. The entire small burst has a continuous fine dark red outline, a broad white border and a soft grey shadow. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "1d54872c1e58d5cbb677c93543e46d620e081922a18497efa76d95a746a05823",
+  "anchor_sha256": "d591b3a277af2b2c9b72edee56873543817a4d09e563e26a3a0d506088d900d4",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "a84a67615c1480c6746eceeda848e1791173929e6051bfa2b2ff965380b4a00f",
+  "namespace": "25b70ed8d1d64aac8d7e",
+  "reference_sha256": "d591b3a277af2b2c9b72edee56873543817a4d09e563e26a3a0d506088d900d4",
+  "output_sha256": "80a6213ae5b928318f5c60084dc8ac5d71a9dbb9d5ff11c96e459b9d22321ec1",
+  "generation_evidence_sha256": "11519524d9234966b0edd080188a9c9d80cc24f3babdae948e11e9523b347b00",
+  "cutout_evidence_sha256": "ff799ad6f65ac39753bc2bf2a10776fb8cfc206c520a45d5c9bb8d71805b58e8",
+  "finished_at": "2026-12-18T09:53:20+00:00"
+}
