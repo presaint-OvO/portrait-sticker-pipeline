@@ -1,0 +1,20 @@
+{
+  "kind": "excited",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Show delighted excitement. Lift both brows and open the eyes wide, round and radiant. Inside both eyes, add matching white glints entirely within the original colored irises. Keep the center of each pupil dark and untouched. One small white four-point reflection at the bottom outer edge of each iris. Retain the iris colors. Both cheeks match the reference exactly. The tiny mouth opens into a happy shallow U. Directly underneath the original lip line is a single uninterrupted dark red interior and a little coral arc at the bottom. Put just two little golden twinkles in the background, one in the upper left margin above the temple, one in the right margin beside the lower cheek. Make these tiny, like pinpricks of yellow light with four points. Keep both little glints entirely outside the portrait. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Wrap each miniature yellow mark in its own white sticker rim casting a little gray shadow below. The entire mark is smaller than a single iris. Keep the rest of the page blank. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5",
+  "anchor_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "0f8ed21a430474311c3a4e0f84ddedfa2c5b18ad4d205dc820aba68ad8a9ddaa",
+  "namespace": "482b22087be84ac5b380",
+  "reference_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "output_sha256": "970880b561cfb3dacf21b2e611a157eff3afcd27b3d1e83007cab4732239eb72",
+  "generation_evidence_sha256": "ff2729e103facc0ec7e405821e7e228544e29dd26c55e11149b525cfe4e8c309",
+  "cutout_evidence_sha256": "45193620cede63678775c2f87a2c367fb0ba343bc872b6a52622424e1c6f968e",
+  "finished_at": "2026-12-18T09:59:42+00:00"
+}

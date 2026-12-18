@@ -1,0 +1,20 @@
+{
+  "kind": "crying",
+  "prompt": "Leave the entire upper face exactly as supplied, down to and including the lowest edges of the eyes and any existing frames. Preserve the original eyebrows completely unchanged, including their lightness and original color. Both eyes stay open. Draw a small closed mouth as a smooth arch with both corners turned down in sorrow. The brow line slopes sadly downwards from the middle towards each temple. Preserve the lower borders of both eyes and any existing frames as unbroken lines in the foreground. On each bare cheek put one shiny, extra narrow blue water streak. It begins in full contact with the lower eye contour and stays pencil-thin all the way down. These run BEHIND the existing foreground, like two ribbons threaded under opaque bars. Its flat top is tucked directly under the bottommost outline. The dark edge runs continuously across the top of each streak, covering it completely. Nothing blue can cross an existing opaque outline. These are the only two wet areas, one on each outer cheek. Both streaks descend vertically to mid-cheek and end in soft rounded tips. Keep the entire middle of the face from the nose to the bottom of the chin completely dry, with only the short frown on unbroken skin. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Retain the original chin details, dry and intact. Preserve the original iris color and all existing foreground outlines, colors and translucent tints, edge to edge. Keep the white cut edge and soft shadow continuous around the sticker. Keep exactly the same front-facing chibi, head size, skin tone, hairstyle, age, outfit, accessories, fine linework, white cut edge, subtle shadow and crop. Preserve every foreground contour. Keep both hands outside the frame. Copy the entire outfit unchanged, including every printed letter, word and graphic on the fabric in its exact position. Leave plain clothing plain. Keep the background pure white.",
+  "source_sha256": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5",
+  "anchor_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "2f3f22969bd9b0b2dd76d8598ff287a0ed37a769fb3b9744d4362a4dc0402d11",
+  "namespace": "4ffc3742a33e43d188a5",
+  "reference_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "output_sha256": "7ed396bd71b0dec022a15739b9b8206e980b0153d8b7397ca7b963a4fed66696",
+  "generation_evidence_sha256": "219597972e5992569593897e246bb84aa546f75d9573b257be465ea2d312cbe4",
+  "cutout_evidence_sha256": "8d4005ea3e67cc84a5b1ae12d71d237d9ade743977a7d604b807416688fff9a8",
+  "finished_at": "2026-12-18T09:58:39+00:00"
+}

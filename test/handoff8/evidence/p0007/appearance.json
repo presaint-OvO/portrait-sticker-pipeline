@@ -1,0 +1,15 @@
+{
+  "description": "A person with pale skin. Long, vibrant turquoise twin-tails cascade down the shoulders. The character wears a sleek, gray vest with a high collar, a black skirt, and black thigh-high boots. The collar is sharp and structured, with a subtle pattern along the edge. The eyes are large and expressive, with a soft gaze. A small red mark is visible on the left shoulder.",
+  "skin_response": "A person with pale skin.",
+  "appearance_response": "Long, vibrant turquoise twin-tails cascade down the shoulders. The character wears a sleek, gray vest with a high collar, a black skirt, and black thigh-high boots. The collar is sharp and structured, with a subtle pattern along the edge. The eyes are large and expressive, with a soft gaze. A small red mark is visible on the left shoulder.",
+  "framing": {
+    "method": "whole_image",
+    "box": [
+      0,
+      0,
+      250,
+      375
+    ]
+  },
+  "source_sha256": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5"
+}

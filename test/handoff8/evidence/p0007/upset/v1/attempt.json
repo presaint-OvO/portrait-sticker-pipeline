@@ -1,0 +1,20 @@
+{
+  "kind": "upset",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Draw the little closed mouth as one short wavy line, like a tiny tilde repeated twice. Keep each end simple and tapered. The small waves are concentrated in the middle. Make the face look fed up. Half lower the eyelids into horizontal lines above rounded irises that touch the curved lower lids. Tilt the eyebrows a little inward, keeping skin smooth. Float one miniature black doodle entirely in the empty white corner above and left of the outermost silhouette, including any existing headwear. Leave an obvious strip of white space on all sides. A single thick curving stroke forms three loose overlapping loops with open white centers. Shrink the doodle to fit the open space. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give the doodle a broad solid white sticker edge with a distinct soft grey drop shadow under the entire white cut border. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5",
+  "anchor_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "1e8a5d9c0c386fd1fec8310a25f3275c5139ec72ba522cd82076243e5fdc1c7d",
+  "namespace": "16bf11c5110e40328dbd",
+  "reference_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "output_sha256": "4aefdeee8bb0cf83bcd1542f75a76f272aa48c5627d40e7e99026416e3e50e92",
+  "generation_evidence_sha256": "1ddb85ea52a85dc890795ca075a95db0ef0d241c6f8245ec831402472c1ac616",
+  "cutout_evidence_sha256": "a9d3d3bb223a96c3d9ad613bb0fc3cc05aac68c1c81a93b855726a7323208482",
+  "finished_at": "2026-12-18T09:59:34+00:00"
+}

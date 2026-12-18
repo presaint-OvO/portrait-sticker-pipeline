@@ -1,0 +1,285 @@
+{
+  "status": "success",
+  "fingerprint": "b79d9e497b3ef0bab37336112960ba9ca099942ebc0cd565d492a67ad1a0401f",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "psqa/gated/4f3af639937049e68ba1/reference.png"
+      }
+    },
+    "2": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "flux-2-klein-9b-fp8.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+        "type": "flux2",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "flux2-vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. A frightened little gasp. Draw a small open mouth with a curved high center, low ends, and one clearly visible dark burgundy interior. Leave the skin at both corners smooth. Lift the inner brow tips well above the eyes in alarm. Widen the eyes in fear by raising the upper eyelids. Keep the original colored irises, pupils and pure white reflections intact, with a little extra white visible around each iris. The eyes are dry and clear. Keep the mouth, its corners and chin entirely dry. In the blank margin on each side of the head, three tiny narrow hollow triangular rays with thin black outlines point inward. Each is a miniature sticker with a thick unbroken white contour and faint gray shadow around the entire perimeter, especially beneath the lowest point. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background."
+      }
+    },
+    "6": {
+      "class_type": "ConditioningZeroOut",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "1",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "8": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "9": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "6",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "CFGGuider",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "positive": [
+          "8",
+          0
+        ],
+        "negative": [
+          "9",
+          0
+        ],
+        "cfg": 1.0
+      }
+    },
+    "11": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 822444379945758
+      }
+    },
+    "12": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      }
+    },
+    "13": {
+      "class_type": "Flux2Scheduler",
+      "inputs": {
+        "steps": 4,
+        "width": 768,
+        "height": 768
+      }
+    },
+    "14": {
+      "class_type": "EmptyFlux2LatentImage",
+      "inputs": {
+        "width": 768,
+        "height": 768,
+        "batch_size": 1
+      }
+    },
+    "15": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "11",
+          0
+        ],
+        "guider": [
+          "10",
+          0
+        ],
+        "sampler": [
+          "12",
+          0
+        ],
+        "sigmas": [
+          "13",
+          0
+        ],
+        "latent_image": [
+          "14",
+          0
+        ]
+      }
+    },
+    "16": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "15",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "17": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "16",
+          0
+        ],
+        "filename_prefix": "psqa/gated/4f3af639937049e68ba1/generated"
+      }
+    },
+    "cut_2": {
+      "class_type": "LoadBackgroundRemovalModel",
+      "inputs": {
+        "bg_removal_name": "birefnet.safetensors"
+      }
+    },
+    "cut_3": {
+      "class_type": "RemoveBackground",
+      "inputs": {
+        "bg_removal_model": [
+          "cut_2",
+          0
+        ],
+        "image": [
+          "16",
+          0
+        ],
+        "resolution": 1024
+      }
+    },
+    "cut_4": {
+      "class_type": "InvertMask",
+      "inputs": {
+        "mask": [
+          "cut_3",
+          0
+        ]
+      }
+    },
+    "cut_5": {
+      "class_type": "JoinImageWithAlpha",
+      "inputs": {
+        "image": [
+          "16",
+          0
+        ],
+        "alpha": [
+          "cut_4",
+          0
+        ]
+      }
+    },
+    "cut_6": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "cut_5",
+          0
+        ],
+        "filename_prefix": "psqa/gated/4f3af639937049e68ba1/cutout"
+      }
+    }
+  },
+  "prefix": "psqa/gated/4f3af639937049e68ba1/generated",
+  "prompt_id": "051dd4bf-055d-4515-b810-a7acd361fcf9",
+  "submitted_at": "2026-12-18T09:59:49+00:00",
+  "events": [
+    [
+      "execution_start",
+      {
+        "prompt_id": "051dd4bf-055d-4515-b810-a7acd361fcf9",
+        "timestamp": 1797587989285
+      }
+    ],
+    [
+      "execution_cached",
+      {
+        "nodes": [
+          "2",
+          "3",
+          "4",
+          "11",
+          "12",
+          "13",
+          "14",
+          "cut_2"
+        ],
+        "prompt_id": "051dd4bf-055d-4515-b810-a7acd361fcf9",
+        "timestamp": 1797587989293
+      }
+    ],
+    [
+      "execution_success",
+      {
+        "prompt_id": "051dd4bf-055d-4515-b810-a7acd361fcf9",
+        "timestamp": 1797587991877
+      }
+    ]
+  ],
+  "finished_at": "2026-12-18T09:59:52+00:00",
+  "output": {
+    "filename": "generated_00001_.png",
+    "subfolder": "psqa\\gated\\4f3af639937049e68ba1",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 768,
+      "height": 768
+    }
+  },
+  "output_sha256": "3b1a2863b15e63cfcaf55e53d04d9f54683610fad32856da91147f94153bca8d"
+}

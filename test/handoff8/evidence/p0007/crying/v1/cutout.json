@@ -1,0 +1,285 @@
+{
+  "status": "success",
+  "fingerprint": "d2f922b69ef7a7b66e4c98b8adfd3f014e3169b75ba726c8e2a837b40ba461cb",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "psqa/gated/4ffc3742a33e43d188a5/reference.png"
+      }
+    },
+    "2": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "flux-2-klein-9b-fp8.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+        "type": "flux2",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "flux2-vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Leave the entire upper face exactly as supplied, down to and including the lowest edges of the eyes and any existing frames. Preserve the original eyebrows completely unchanged, including their lightness and original color. Both eyes stay open. Draw a small closed mouth as a smooth arch with both corners turned down in sorrow. The brow line slopes sadly downwards from the middle towards each temple. Preserve the lower borders of both eyes and any existing frames as unbroken lines in the foreground. On each bare cheek put one shiny, extra narrow blue water streak. It begins in full contact with the lower eye contour and stays pencil-thin all the way down. These run BEHIND the existing foreground, like two ribbons threaded under opaque bars. Its flat top is tucked directly under the bottommost outline. The dark edge runs continuously across the top of each streak, covering it completely. Nothing blue can cross an existing opaque outline. These are the only two wet areas, one on each outer cheek. Both streaks descend vertically to mid-cheek and end in soft rounded tips. Keep the entire middle of the face from the nose to the bottom of the chin completely dry, with only the short frown on unbroken skin. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Retain the original chin details, dry and intact. Preserve the original iris color and all existing foreground outlines, colors and translucent tints, edge to edge. Keep the white cut edge and soft shadow continuous around the sticker. Keep exactly the same front-facing chibi, head size, skin tone, hairstyle, age, outfit, accessories, fine linework, white cut edge, subtle shadow and crop. Preserve every foreground contour. Keep both hands outside the frame. Copy the entire outfit unchanged, including every printed letter, word and graphic on the fabric in its exact position. Leave plain clothing plain. Keep the background pure white."
+      }
+    },
+    "6": {
+      "class_type": "ConditioningZeroOut",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "1",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "8": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "9": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "6",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "CFGGuider",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "positive": [
+          "8",
+          0
+        ],
+        "negative": [
+          "9",
+          0
+        ],
+        "cfg": 1.0
+      }
+    },
+    "11": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 822444379945758
+      }
+    },
+    "12": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      }
+    },
+    "13": {
+      "class_type": "Flux2Scheduler",
+      "inputs": {
+        "steps": 4,
+        "width": 768,
+        "height": 768
+      }
+    },
+    "14": {
+      "class_type": "EmptyFlux2LatentImage",
+      "inputs": {
+        "width": 768,
+        "height": 768,
+        "batch_size": 1
+      }
+    },
+    "15": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "11",
+          0
+        ],
+        "guider": [
+          "10",
+          0
+        ],
+        "sampler": [
+          "12",
+          0
+        ],
+        "sigmas": [
+          "13",
+          0
+        ],
+        "latent_image": [
+          "14",
+          0
+        ]
+      }
+    },
+    "16": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "15",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "17": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "16",
+          0
+        ],
+        "filename_prefix": "psqa/gated/4ffc3742a33e43d188a5/generated"
+      }
+    },
+    "cut_2": {
+      "class_type": "LoadBackgroundRemovalModel",
+      "inputs": {
+        "bg_removal_name": "birefnet.safetensors"
+      }
+    },
+    "cut_3": {
+      "class_type": "RemoveBackground",
+      "inputs": {
+        "bg_removal_model": [
+          "cut_2",
+          0
+        ],
+        "image": [
+          "16",
+          0
+        ],
+        "resolution": 1024
+      }
+    },
+    "cut_4": {
+      "class_type": "InvertMask",
+      "inputs": {
+        "mask": [
+          "cut_3",
+          0
+        ]
+      }
+    },
+    "cut_5": {
+      "class_type": "JoinImageWithAlpha",
+      "inputs": {
+        "image": [
+          "16",
+          0
+        ],
+        "alpha": [
+          "cut_4",
+          0
+        ]
+      }
+    },
+    "cut_6": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "cut_5",
+          0
+        ],
+        "filename_prefix": "psqa/gated/4ffc3742a33e43d188a5/cutout"
+      }
+    }
+  },
+  "prefix": "psqa/gated/4ffc3742a33e43d188a5/cutout",
+  "prompt_id": "5b3dd0f3-2500-44b2-8c00-b6b8a1429910",
+  "submitted_at": "2026-12-18T09:58:36+00:00",
+  "events": [
+    [
+      "execution_start",
+      {
+        "prompt_id": "5b3dd0f3-2500-44b2-8c00-b6b8a1429910",
+        "timestamp": 1797587916426
+      }
+    ],
+    [
+      "execution_cached",
+      {
+        "nodes": [
+          "2",
+          "3",
+          "4",
+          "11",
+          "12",
+          "13",
+          "14",
+          "cut_2"
+        ],
+        "prompt_id": "5b3dd0f3-2500-44b2-8c00-b6b8a1429910",
+        "timestamp": 1797587916436
+      }
+    ],
+    [
+      "execution_success",
+      {
+        "prompt_id": "5b3dd0f3-2500-44b2-8c00-b6b8a1429910",
+        "timestamp": 1797587919147
+      }
+    ]
+  ],
+  "finished_at": "2026-12-18T09:58:39+00:00",
+  "output": {
+    "filename": "cutout_00001_.png",
+    "subfolder": "psqa\\gated\\4ffc3742a33e43d188a5",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 768,
+      "height": 768
+    }
+  },
+  "output_sha256": "3d57c60ba15ae31d114e0b2621bef9e599b6d0c9b54aa61b3be03b8aff769557"
+}

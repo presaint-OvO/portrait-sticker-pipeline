@@ -1,0 +1,78 @@
+{
+  "pid": "p0007",
+  "source_sha256": "a21fc66c79620aae5c2ea573b6eb72e366db789b3c0452c061722f61720e2af5",
+  "photo_sha256": "96c481afa07c10d2de05af9c7d428be08b1b91924c2078ccb228aa25a99bd778",
+  "anchor_sha256": "d659350499a565e4d279efbffec6af5cc55fb12bce2f541020855f6955ef25db",
+  "anchor_version": 1,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 1,
+      "sha256": "e2cf6f5ef71bc55b731f069f4a4de28512a7981ecf36dd7d5317a2ff5fbe60d5"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "7ed396bd71b0dec022a15739b9b8206e980b0153d8b7397ca7b963a4fed66696"
+    },
+    "angry": {
+      "version": 2,
+      "sha256": "1650a55cb20aa468e2e73401f0a81b5786b16b3dc9901eb34fff919298b11739"
+    },
+    "loving": {
+      "version": 1,
+      "sha256": "ce1378bb992bec45127cc2922da42b06dd451bd4e0e8b1192ae57e478c607e1d"
+    },
+    "shy": {
+      "version": 1,
+      "sha256": "988b912e02e7d4ce8dfc53f04d80192ec1d34b06519229cf6326ef805023042f"
+    },
+    "surprised": {
+      "version": 1,
+      "sha256": "bcd07436cf379259b7b79e32c1d7a342388eb4eeb64454a00f5a1e36b9aa7370"
+    },
+    "confused": {
+      "version": 1,
+      "sha256": "009f04d26e29baa6c41edcd2c6bb66a24ed1a6fbd4bcb46254ae1009baeeda2e"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "012caceaf48333f7b870ab4890248c18768b2cece1552150a035bd15638d218c"
+    },
+    "proud": {
+      "version": 1,
+      "sha256": "1d60b847f9af1c1a5ea3a0995608834ca784ad72176b6709574ba17956ce1065"
+    },
+    "emotionally_touched": {
+      "version": 2,
+      "sha256": "019c0b9418cd7ec7b74578ee7104fafe8f784fb9f7aad272e62621e2fe71ff57"
+    },
+    "kissing": {
+      "version": 1,
+      "sha256": "3b265d93eca241be183fc676dbf3b1037082d5cbd8e0c6634f2dcfad8e4e5c11"
+    },
+    "upset": {
+      "version": 2,
+      "sha256": "e674959b42d7a106f9e424d51a24bf2a7ca9ab804a683d5be861d94d1647d715",
+      "status": "未通过",
+      "reason": "未通过 · 第2版人物、发饰和服装与中性锚点一致，均无眼镜。皱眉配合平压的上眼睑，烦躁感明确，虹膜比第1、3版更完整，居中的波浪嘴短于单眼，比第4、5版更符合要求。左上方线团位置正确，白边完整，眼角干爽。仍未通过的原因是双眼下缘偏平，虹膜下方仍有明显成片眼白，未自然延伸至圆弧形下眼缘。"
+    },
+    "thinking": {
+      "version": 1,
+      "sha256": "133cf6d5161382d48836907ab1c7c50d8edef6aaa4cdc43d11cdd1b46de21ae1"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "970880b561cfb3dacf21b2e611a157eff3afcd27b3d1e83007cab4732239eb72"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "180a4b77d28d761ab9bced412b2c1a9b020d5655d20f014163d099ec8f2da893"
+    }
+  },
+  "status": "未通过",
+  "unpassed": [
+    "upset"
+  ],
+  "sheet_sha256": "9222deaad413018e28d6dbb6e9109c1e4ab8537f7e02cca880b0b2346482d4d7"
+}
