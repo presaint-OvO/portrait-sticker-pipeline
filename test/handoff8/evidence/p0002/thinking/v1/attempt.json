@@ -1,0 +1,20 @@
+{
+  "kind": "thinking",
+  "prompt": "Preserve this sticker, changing only the thinking expression, right hand gesture and the specified tiny bubbles. Keep the shoulder width, head and torso at the original size and angle. Ponder quietly. Rest the chin lightly on the knuckles of the character's right hand on the viewer's left, wrist aligned with the forearm and elbow below the crop. Keep the mouth clear. Both eyes look forward under gently furrowed brows. A very short neutral mouth line. In the blank upper right margin place two identical miniature circular white dots, one slightly above the other. Use the same very small size for all two, each a white pinprick enclosed by one thin black circle. Keep them completely outside the entire head. These two tiny circles are the only marks. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. The tiny outside circles are empty and well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "ac124e3c1b07cf466d32c5bc1e087fe63bd467e92670907142b27813021f5235",
+  "anchor_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "0addecb85d0544ce44844992847b875fcacecb6762e5a546a31aef1577a03348",
+  "namespace": "cf1ef17647484e969b7f",
+  "reference_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "output_sha256": "bc9dda37fa1ae535d69ecb8d89629059df30987c94a788742723b17559571d49",
+  "generation_evidence_sha256": "1af9c6f4c5f7f4d1af38b8bfe58ae4653e4e6cb089c1cb6c5f216a5a6d4b0cf2",
+  "cutout_evidence_sha256": "0174c5f9913ddf20450d9a362df0c68383c7b43342e2d9825e5998d9e6d3e265",
+  "finished_at": "2026-12-18T09:52:09+00:00"
+}

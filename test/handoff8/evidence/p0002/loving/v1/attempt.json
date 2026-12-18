@@ -1,0 +1,20 @@
+{
+  "kind": "loving",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Playfully wink the eye on the viewer's right into a smooth upward curve and keep the opposite eye round, bright and fully open. Gently raise both cheeks with a hint of peach blush. The closed mouth makes a short sweet upward curve. Draw two tiny separate rose-pink hearts, one smaller than the other, rising only in the empty white margin beyond the winking side. Leave the opposite margin plain. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "ac124e3c1b07cf466d32c5bc1e087fe63bd467e92670907142b27813021f5235",
+  "anchor_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "9cd3e5835fb0434e40410a88f96839ac592feae17f9d410439ae4b71d3efcb11",
+  "namespace": "409ad086243a42bfa02b",
+  "reference_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "output_sha256": "4d832f07d4dc74e4d7fe9389d55f4ccf1620d864eb51cfb186e2ba948192092e",
+  "generation_evidence_sha256": "5885d6369afd0f1b5ad260cf86a315385b584ec7c9e39ab7b458ceee063169af",
+  "cutout_evidence_sha256": "d7e77a1cd1aaa1ceb21ef2f8a3842631d3de9f29c8bf75c5715402a32ef72e1f",
+  "finished_at": "2026-12-18T09:51:26+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "tired",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Draw sleepy, heavy eyelids, drooping to cover the upper half of each iris. Let the remaining visible irises look slightly down. The original dark foreground contours in front of both eyes stay intact. Slope both brows softly down at the outside ends. Shape a tiny, loose closed frown. In the white gap to the upper right beyond the head, two separate small black capital Z glyphs drift diagonally up, one slightly smaller than the other. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each Z a thick white sticker edge and soft gray shadow following its Z shape. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "ac124e3c1b07cf466d32c5bc1e087fe63bd467e92670907142b27813021f5235",
+  "anchor_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "773b068a7164058b318b18c0bde508ab664ec3eb006bbb41db1b682f9fa325db",
+  "namespace": "b898e3597f2443329853",
+  "reference_sha256": "44b6db3e03ef8e3ee6621c34bd5a60f5b4f8a9bfdcbae3a25c92429b9594d7c4",
+  "output_sha256": "4d91af84795c496facda00e2ea207c4998d9f1cbbb0cbc423ef7fa26c748c101",
+  "generation_evidence_sha256": "9e1814c2b6f98b4f701434dd1e4f93b24cf5f5c9782a31632e5e8dd40ed95f39",
+  "cutout_evidence_sha256": "faa3cec0fcf9e1398604881a711f19cbf953ea21f65c57a00d2ed5af32277c19",
+  "finished_at": "2026-12-18T09:51:48+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. A young boy with a clean, straight hairline and dark, neatly styled hair. He wears a light blue cap with a white logo and a blue mountain graphic. The cap sits snugly on his head. He wears a green hoodie with white drawstrings, the collar neatly folded.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "A young boy with a clean, straight hairline and dark, neatly styled hair. He wears a light blue cap with a white logo and a blue mountain graphic. The cap sits snugly on his head. He wears a green hoodie with white drawstrings, the collar neatly folded.",
+  "framing": {
+    "method": "face",
+    "box": [
+      214,
+      31,
+      529,
+      346
+    ]
+  },
+  "source_sha256": "ac124e3c1b07cf466d32c5bc1e087fe63bd467e92670907142b27813021f5235"
+}
