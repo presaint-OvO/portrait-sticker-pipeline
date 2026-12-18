@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. A young girl with dark, wavy hair and a bright, expressive gaze. Her hairline is neat, and her eyes are wide and lively. She wears a red top with a white polka-dot ribbon tied at the neck. A white headband with a small green bow sits atop her head, and a red apple rests on it.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "A young girl with dark, wavy hair and a bright, expressive gaze. Her hairline is neat, and her eyes are wide and lively. She wears a red top with a white polka-dot ribbon tied at the neck. A white headband with a small green bow sits atop her head, and a red apple rests on it.",
+  "framing": {
+    "method": "face",
+    "box": [
+      0,
+      282,
+      561,
+      843
+    ]
+  },
+  "source_sha256": "09e44ce5175dcd7c88951e4a53824c22c956f913fc45f8eef4a79b7f5d14478e"
+}

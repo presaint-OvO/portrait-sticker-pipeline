@@ -1,0 +1,20 @@
+{
+  "kind": "confused",
+  "prompt": "Show a puzzled double take. Raise the brow on the viewer's left in a clear arch and draw the other slightly inward. Keep both eyes looking straight ahead, the eye under the raised brow a little more open. Relax the jaw. Draw the closed mouth as one compact, continuous, gently curved stroke sloping gently down to one side, with clean ends and no detached corner creases. Place exactly two black question marks in clear space beyond the hair, one beside each temple, each with a complete hook and a separate round dot. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Retain the original chin details, dry and intact. Preserve the original iris color and all existing foreground outlines, colors and translucent tints, edge to edge. Give each outside accent a complete solid white sticker border with a faint shadow. Keep each mark about one iris across in clear space off the hair and face. Keep exactly the same front-facing chibi, head size, skin tone, hairstyle, age, outfit, accessories, fine linework, white cut edge, subtle shadow and crop. Preserve every foreground contour. Keep both hands outside the frame. Copy the entire outfit unchanged, including every printed letter, word and graphic on the fabric in its exact position. Leave plain clothing plain. Keep the background pure white.",
+  "source_sha256": "09e44ce5175dcd7c88951e4a53824c22c956f913fc45f8eef4a79b7f5d14478e",
+  "anchor_sha256": "34f0903f55e01dff54122c0ef75305c456c71fac8849e07593eb765aaab26f3c",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 2,
+  "seed": 822444379945758,
+  "fingerprint": "ec8610c85f753c35b63de8b47d1fe4f68c7a5db685600c98df1450bd497283c7",
+  "namespace": "5fb148ca1a3f4424986a",
+  "reference_sha256": "34f0903f55e01dff54122c0ef75305c456c71fac8849e07593eb765aaab26f3c",
+  "output_sha256": "1c4e32c249c9d8a402ff5ef265d7cdb99a8d4b912518900bd3ee55fbbbbc669a",
+  "generation_evidence_sha256": "ffed7835ce127488d9f3480a0a9fe80c9c1cc72754cea430e089126b304cae9e",
+  "cutout_evidence_sha256": "c808718abe4a85e483a11f6b292d29fcd3c79cdbeac19ad67037ed34662e8da9",
+  "finished_at": "2026-12-18T09:53:23+00:00"
+}

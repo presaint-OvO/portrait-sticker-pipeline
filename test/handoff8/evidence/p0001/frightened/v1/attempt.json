@@ -1,0 +1,20 @@
+{
+  "kind": "frightened",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. A frightened little gasp. Draw a small open mouth with a curved high center, low ends, and one clearly visible dark burgundy interior. Leave the skin at both corners smooth. Lift the inner brow tips well above the eyes in alarm. Widen the eyes in fear by raising the upper eyelids. Keep the original colored irises, pupils and pure white reflections intact, with a little extra white visible around each iris. The eyes are dry and clear. Keep the mouth, its corners and chin entirely dry. In the blank margin on each side of the head, three tiny narrow hollow triangular rays with thin black outlines point inward. Each is a miniature sticker with a thick unbroken white contour and faint gray shadow around the entire perimeter, especially beneath the lowest point. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a thick solid white sticker edge and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "09e44ce5175dcd7c88951e4a53824c22c956f913fc45f8eef4a79b7f5d14478e",
+  "anchor_sha256": "34f0903f55e01dff54122c0ef75305c456c71fac8849e07593eb765aaab26f3c",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "194183929e5ffd0de2c0700a93b01c7a716edbc7e608b141b847523a2b055275",
+  "namespace": "e1a3b70774ba44e98bc2",
+  "reference_sha256": "34f0903f55e01dff54122c0ef75305c456c71fac8849e07593eb765aaab26f3c",
+  "output_sha256": "fd6208507928498bb0581f8c4c13637fa0f119d4fb206d106c034b659a763873",
+  "generation_evidence_sha256": "6e91b470b52ace60c2763edd192f29c0ca0a073bdf090f69f45d66a8e4af7ee3",
+  "cutout_evidence_sha256": "7c943841a64e2f57533c5eaf4760169a746c5d9dbd873306c1c3b1b6726e726d",
+  "finished_at": "2026-12-18T09:53:11+00:00"
+}
