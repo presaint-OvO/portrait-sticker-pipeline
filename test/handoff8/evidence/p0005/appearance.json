@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. Short black hair with a slight fringe, styled with a clean, modern look. The person wears a white t-shirt with a small green logo on the chest. The collar is neatly trimmed, and the top has a simple round neckline. The ear is visible with a small earring.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "Short black hair with a slight fringe, styled with a clean, modern look. The person wears a white t-shirt with a small green logo on the chest. The collar is neatly trimmed, and the top has a simple round neckline. The ear is visible with a small earring.",
+  "framing": {
+    "method": "face",
+    "box": [
+      302,
+      80,
+      590,
+      368
+    ]
+  },
+  "source_sha256": "ae5072e5f766eba26e57bf874a527d6da5d0fcbc0e1967579dd95bb3b8ba3193"
+}

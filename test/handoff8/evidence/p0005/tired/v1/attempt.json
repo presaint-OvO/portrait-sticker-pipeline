@@ -1,0 +1,20 @@
+{
+  "kind": "tired",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Draw sleepy, heavy eyelids, drooping to cover the upper half of each iris. Let the remaining visible irises look slightly down. The original dark foreground contours in front of both eyes stay intact. Slope both brows softly down at the outside ends. Shape a tiny, loose closed frown. In the white gap to the upper right beyond the head, two separate small black capital Z glyphs drift diagonally up, one slightly smaller than the other. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each Z a thick white sticker edge and soft gray shadow following its Z shape. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "ae5072e5f766eba26e57bf874a527d6da5d0fcbc0e1967579dd95bb3b8ba3193",
+  "anchor_sha256": "043fbf3a5b67c3fc0bf7c57ae5a219482aefb30aabf62695e50617d59c1fa339",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "cfb4f0ee79e6e9749e4597e4907fc05a50a0150675445dca5e2e0aadd185fcdb",
+  "namespace": "7fcac57cc377482f89c0",
+  "reference_sha256": "043fbf3a5b67c3fc0bf7c57ae5a219482aefb30aabf62695e50617d59c1fa339",
+  "output_sha256": "465eed1ac46316a15fabed2279a3e8f246cfcc7351ca3aa0663731879afb2c57",
+  "generation_evidence_sha256": "b295f19ee9cdff7256a5f2a67784c68a50b62501bd487edd7ef35ba6da05e23a",
+  "cutout_evidence_sha256": "ea4908305181c2b3a54bc7c11eb36488f0a2b721e9554e8f57253ae9dc00a609",
+  "finished_at": "2026-12-18T09:56:00+00:00"
+}

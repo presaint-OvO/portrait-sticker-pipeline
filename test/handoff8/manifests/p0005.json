@@ -1,0 +1,81 @@
+{
+  "pid": "p0005",
+  "source_sha256": "ae5072e5f766eba26e57bf874a527d6da5d0fcbc0e1967579dd95bb3b8ba3193",
+  "photo_sha256": "6007dbf77d8480a85623cd6b2e5850d8dda2fd14943cec68eacd6944fe3ef5b9",
+  "anchor_sha256": "043fbf3a5b67c3fc0bf7c57ae5a219482aefb30aabf62695e50617d59c1fa339",
+  "anchor_version": 1,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 1,
+      "sha256": "f69a856c5f240000d754809d54ab7177fc51a1ee2cd9818bbbcf877e77bc2a57"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "3be47ef6a9e1802930ae55a613254c2db055075fdd93e35a2d875ab487b92c62"
+    },
+    "angry": {
+      "version": 2,
+      "sha256": "492a465b66e748e4ee34dc7122c5adecdda75f6072440a2cd222bde00f0fd5c1"
+    },
+    "loving": {
+      "version": 1,
+      "sha256": "f78deebb62eb11cdbd5098597910f2a17fe90b976818bf7a5d2d6800c9aa5071"
+    },
+    "shy": {
+      "version": 1,
+      "sha256": "daf2de7dcfe70efd0f86cf7a8eef1b0656cc36fa8f619d53af01419369643d34"
+    },
+    "surprised": {
+      "version": 1,
+      "sha256": "53a8153341b9dc92b531b722d5782bed2c11a39f644ed6ebd40d52bb6b10ed33"
+    },
+    "confused": {
+      "version": 5,
+      "sha256": "9ebd899c47319ecac77ffca5c2262025d6aff9b28072edbd7e94f502c862550e",
+      "status": "未通过",
+      "reason": "未通过 · 第5版最接近合格。脸型、发型、肤色、右耳银环及白衣绿标均贴合中性锚点，均无眼镜。两侧问号弯钩、圆点及白边完整，衣服底部白边连续，优于前四版。半眯眼和微歪嘴有疑惑感，但双眉内压较重，仍偏恼怒，画面右侧嘴角突起后急折回卷，形成明显多余褶皱，仍予驳回。"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "465eed1ac46316a15fabed2279a3e8f246cfcc7351ca3aa0663731879afb2c57"
+    },
+    "proud": {
+      "version": 4,
+      "sha256": "5bf8291d7331394b3a9b61324b8291305299867ceea97ba1a11ec3d0212aad21",
+      "status": "未通过",
+      "reason": "未通过 · 第4版最接近合格。脸型、发型、耳饰和衣领与锚点一致，均无眼镜。扬眉、微眯双眼和上扬嘴角的得意感较强，双眼虹膜及自然高光完整。两颗黄色四尖闪星内部均无黑线，下方闪星白边及主体底边完整。仍未通过：右上闪星右尖轮廓破损，内部有灰白污斑，局部白边不清晰；笑嘴略显对称，歪嘴感不足。"
+    },
+    "emotionally_touched": {
+      "version": 1,
+      "sha256": "5f441a4ad4778bb4f20069f44818ad2ee59371bd7c81897a3b1bf01453d92d5d"
+    },
+    "kissing": {
+      "version": 1,
+      "sha256": "978eac20bcdadf850b94e33c6c7bd6e95aeafa3e1d71838d1e15ae60b543325e"
+    },
+    "upset": {
+      "version": 1,
+      "sha256": "b0ebe96212f9ded3ed79c6a63ec7ec376186a14e65e2966fa4a7959adfc7ddfc"
+    },
+    "thinking": {
+      "version": 3,
+      "sha256": "33b171da22643a9328feeedc9c7f0ebc1034cbc57a4fe2601d1ed091739a4234"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "6cb40d4800b7a301a3a78d9347f9eda98bf011b371342a2ab88946cafba77847"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "96c698f8723767a6d5dc70a6d3fc26635fb59fb874f6e59734bb5683c07d25ec"
+    }
+  },
+  "status": "未通过",
+  "unpassed": [
+    "confused",
+    "proud"
+  ],
+  "sheet_sha256": "0a6fc96185b199f8a8d3a0fb52ade0202712990275286e139d44db21301fc80e"
+}
