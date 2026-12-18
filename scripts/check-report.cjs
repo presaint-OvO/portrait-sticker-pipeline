@@ -1,0 +1,38 @@
+const {chromium}=require('playwright')
+const {pathToFileURL,fileURLToPath}=require('node:url'),path=require('node:path'),fs=require('node:fs'),assert=require('node:assert/strict')
+;(async()=>{
+const base=path.resolve(process.argv[2])
+const browser=await chromium.launch({executablePath:process.env.CHROME_BIN || 'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true})
+try{
+const page=await browser.newPage({viewport:{width:1390,height:980}})
+const errors=[]
+page.on('pageerror',e=>errors.push(e.message))
+const stats=JSON.parse(fs.readFileSync(path.join(base,'performance.json'),'utf8'))
+await page.goto(pathToFileURL(path.join(base,'report.html')).href)
+assert.deepEqual(errors,[])
+assert.equal(await page.locator('#timeline button').count(),stats.segments.length)
+assert.equal(await page.locator('#targets tbody tr').count(),stats.targets.length)
+await page.screenshot({path:'top.png'})
+if(stats.summary.final){
+  assert.equal(stats.targets.length,stats.people.length*16)
+  for(const l of await page.evaluate(()=>Array.from(document.links,a=>a.href)))assert.ok(fs.existsSync(fileURLToPath(l)),l)
+}
+await page.selectOption('#filter','seed')
+assert.equal(await page.locator('#targets tbody tr').count(),stats.targets.filter(r=>r.n>=4).length)
+await page.selectOption('#filter','failed')
+assert.equal(await page.locator('#targets tbody tr').count(),stats.targets.filter(r=>r.status==='未通过').length)
+await page.selectOption('#filter','anchor')
+assert.equal(await page.locator('#targets tbody tr').count(),stats.targets.filter(r=>r.kind==='neutral').length)
+await page.selectOption('#filter','all')
+await page.selectOption('#person','p0001')
+assert.equal(await page.locator('#targets tbody tr').count(),stats.targets.filter(r=>r.pid==='p0001').length)
+await page.setViewportSize({width:390,height:844})
+assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth))
+await page.screenshot({path:'report-mobile.png'})
+const link=page.locator('#targets a').first(), kind=(await link.getAttribute('href')).split('/').at(-1)
+await link.click()
+assert.equal(await page.locator('#grid button[aria-pressed="true"]').getAttribute('data-k'),kind)
+assert.deepEqual(errors,[])
+console.log('Report OK',stats.targets.length,'targets,',stats.segments.length,'steps')
+}finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

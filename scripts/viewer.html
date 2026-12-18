@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>角色表情包 · 生成与评审</title>
+<style>
+:root{--ink:#202935;--muted:#68717f;--line:#d9e1e6;--good:#00695b;--bad:#a93016;--soft:#e4f5ef}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink)}
+main{width:min(1260px,95%);margin:auto;padding:24px 0 40px}
+header,.bar,.space,nav,.list{display:flex;align-items:center;gap:12px}
+.space,header,.bar{justify-content:space-between;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:26px}h2{font-size:20px}h3{font-size:16px}
+header{margin-bottom:18px}header p,footer,.hint,small{font-size:13px;color:var(--muted)}
+button,a{cursor:pointer;font:inherit;color:inherit}
+a{color:var(--good);text-underline-offset:3px}
+button{background:white;text-align:left;border:1px solid var(--line);border-radius:12px;padding:0}
+button:hover,button[aria-pressed=true]{border-color:var(--good);box-shadow:0 0 0 1px var(--good)}
+button[aria-pressed=true]{background:#edf9f5}
+nav{display:grid;grid-template-columns:repeat(6,1fr)}
+nav button{display:flex;align-items:center;gap:10px;min-width:0;padding:8px}
+nav img{width:clamp(44px,5vw,72px);aspect-ratio:1;object-fit:contain;border-radius:6px;background:white}
+nav b,nav small{display:block}nav b{font-size:15px}nav small{font-size:12px}
+.bar{margin:20px 0 11px}
+.pill{background:var(--good);padding:8px 16px;color:white;border-radius:9px;text-decoration:none;font-weight:600;font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(325px,1fr);gap:22px;align-items:start}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#grid button{overflow:hidden;text-align:center;position:relative}
+#grid img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+#grid .caption{display:flex;align-items:center;justify-content:center;gap:5px;font-weight:600;padding:5px 0 8px;font-size:14px}
+#grid small{font-weight:400;font-variant-numeric:tabular-nums}
+#grid i{position:absolute;right:4px;top:4px;font-size:12px;font-style:normal;background:#f2f5f6;border-radius:6px;padding:1px 5px}
+#grid i.bad,.bad{background:#fff0eb;color:var(--bad)}
+.good{color:var(--good);background:var(--soft)}
+.tag{border-radius:6px;padding:2px 7px;font-size:13px;font-weight:600}
+aside{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;min-width:0}
+aside img{width:100%;aspect-ratio:1;object-fit:contain;display:block;max-height:375px}
+aside p{font-size:14px;margin:7px 0}aside .reason{padding:10px 12px;border-radius:8px}
+.list{flex-wrap:wrap;gap:7px;margin:10px 0}
+.list button{border-radius:6px;padding:3px 9px;font-size:13px}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;color:var(--muted);font-size:14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 "Segoe UI",sans-serif}
+#notes{margin-top:14px}
+footer{margin-top:20px;border-top:1px solid var(--line);padding-top:15px}
+@media(max-width:950px){nav{grid-template-columns:repeat(3,1fr)}nav button{display:grid;justify-items:center;gap:4px;text-align:center}nav b{font-size:13px}.layout{grid-template-columns:1fr}#grid{gap:7px}aside{padding:12px}}
+@media(max-width:540px){nav{gap:4px}nav button{padding:5px 0}nav b{font-size:11px}nav small{display:none}nav img{width:100%}#grid .caption{font-size:12px;gap:2px}#grid small{font-size:10px}h1{font-size:22px}.bar{margin-top:12px}#grid{gap:5px}#grid i{font-size:10px}.pill{padding:6px 9px}}
+</style>
+<main><header><div><h1>角色表情包 · 两阶段返工</h1><p id="summary"></p></div><div class="space"><a class="pill" href="report.html">耗时报告</a><a href="overview.png">六组总览</a><a href="timing.csv" download>耗时明细</a><a href="results.json" download>评审记录</a></div></header>
+<nav id="people" aria-label="选择角色"></nav>
+<div class="bar"><div><h2 id="name"></h2><p class="hint" id="info"></p></div><div class="space" id="download"></div></div>
+<div class="layout"><section><div id="grid"></div><p class="hint" id="notes">点选表情可查看原尺寸单图、各版评审意见和耗时。此处首格显示中性锚点，下载的 4×4 拼图首格为输入图。</p></section>
+<aside id="detail" aria-live="polite"></aside></div>
+<footer id="stats"></footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const fmt=n=>n.toFixed(1)+' 秒';
+let card,key;
+const outcome={pass:'通过',fail:'驳回',unsure:'存疑'};
+const passed=data.cards.reduce((a,c)=>a+c.passed,0), sheets=data.cards.filter(c=>c.sheet).length;
+$('summary').textContent=data.cards.length+' 个角色　·　'+sheets+' 张拼图　·　'+passed+' 张表情通过'+(data.final?'':'　·　阶段预览');
+$('stats').innerHTML=esc(data.model)+'　/　Gated '+data.commit.slice(0,7)+'　/　'+data.workers+' 路并行评审　·　'+Object.entries(data.metrics).slice(0,4).map(([k,v])=>esc(k)+'均值 '+fmt(v.mean)).join('　·　')+'<br>单次耗时不含排队。评审并行进行，同一时间段的耗时不能直接相加。';
+function choose(i){
+ card=data.cards[i];
+ $('people').innerHTML=data.cards.map((c,j)=>{
+ const a=c.tiles.neutral, status=a?.status==='未通过'?'锚点未通过':c.passed+'/15 表情通过';
+ return '<button data-i="'+j+'" aria-pressed="'+(i===j)+'"><img alt="" src="'+(a?.src||a?.versions.at(-1).src||c.original)+'"><span><b>'+esc(c.name)+'</b><small>'+status+'</small></span></button>'
+ }).join('');
+ $('name').textContent=card.id.slice(1)+'　'+card.name;
+ $('info').textContent=card.file+(card.tiles.neutral?.status==='通过'?'　·　'+card.first+' 张表情首版通过':(card.tiles.neutral?.status==='未通过'?'　·　采用择优锚点，锚点未通过　·　'+card.passed+' 张表情通过':'　·　锚点评审中'));
+ $('download').innerHTML='<a href="'+card.original+'" target="_blank">打开原图</a>'+(card.sheet?'<a class="pill" href="'+card.sheet+'" target="_blank">查看 4×4 拼图 ↗</a><a href="'+card.sheet+'" download>下载 PNG</a>':'');
+ const failed=Object.keys(card.tiles).find(k=>card.tiles[k].status==='未通过');
+ select(failed||'neutral');
+}
+function select(k){
+ key=k;
+ $('grid').innerHTML=Object.entries(card.tiles).map(([kind,t])=>{
+ let n=t.selected||t.versions.length;
+ return '<button data-k="'+kind+'" aria-pressed="'+(kind===k)+'"><img src="'+(t.src||t.versions.at(-1).src)+'" alt="'+t.label+'">'+(t.status==='通过'?'':'<i class="bad">'+t.status+'</i>')+'<span class="caption">'+t.label+' <small>V'+n+'</small></span></button>'
+ }).join('');
+ const t=card.tiles[k];if(t)detail(t.selected||t.versions.length);
+}
+function detail(n){
+ const t=card.tiles[key],v=t.versions.find(v=>v.rev===n),last=v.review.at(-1),picked=t.selected===n;
+ let label=picked?(t.status==='通过'?'通过':'择优 · 未通过'):outcome[last?.verdict]||'评审中';
+ const url=picked?t.src:v.src;
+ $('detail').innerHTML='<div class="space"><h3>'+t.label+'　V'+n+'</h3><span class="tag '+(label==='通过'?'good':'bad')+'">'+label+'</span></div><a target="_blank" href="'+url+'"><img src="'+url+'" alt="'+t.label+' V'+n+'"></a>'+
+ '<div class="space"><small>生成 '+fmt(v.seconds[0])+'　评审 '+fmt(v.seconds[1])+'</small><a download="'+card.id+'_'+t.label+'_v'+n+'_'+label+'.png" href="'+url+'">下载单图</a></div>'+
+ '<div class="list">'+t.versions.map(m=>'<button aria-pressed="'+(n===m.rev)+'" data-v="'+m.rev+'">V'+m.rev+(m.rev===t.selected?' · 选用':'')+'</button>').join('')+'</div>'+
+ '<small>V'+n+'　'+(n===1?'定稿首版':n<=3?'原 seed 返工':'换 seed 返工')+'　'+v.seed+'</small>'+
+ (t.reason&&picked?'<p class="reason bad">择优理由　'+esc(t.reason)+'</p>':'')+
+ v.review.map(r=>'<p><b>'+outcome[r.verdict]+'</b>　'+esc(r.evidence)+'</p>').join('')+
+ (last?.fix?'<details open><summary>下一版的局部修改</summary><pre>'+esc(last.fix)+'</pre></details>':'')+
+ '<details><summary>本版生成提示词</summary><pre>'+esc(v.prompt)+'</pre></details>';
+}
+$('people').onclick=e=>{const b=e.target.closest('[data-i]');if(b)choose(+b.dataset.i)};
+$('grid').onclick=e=>{const b=e.target.closest('[data-k]');if(b){select(b.dataset.k);if(innerWidth<=950)$('detail').scrollIntoView({block:'start',behavior:'smooth'})}};
+$('detail').onclick=e=>{const b=e.target.closest('[data-v]');if(b)detail(+b.dataset.v)};
+function anchorLink(){
+ const [i,k]=location.hash.slice(1).split('/');
+ const n=Number(i)-1;
+ choose(data.cards[n]?n:0);
+ if(k&&card.tiles[k])select(k);
+}
+window.onhashchange=anchorLink;anchorLink();
+</script>
+</html>

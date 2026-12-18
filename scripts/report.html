@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>表情包实验 · 生图与评审耗时</title>
+<style>
+:root{--ink:#162e3d;--muted:#536c79;--bg:#f2f5f6;--green:#006959;--line:#dee7ea;--amber:#994608;--blue:#406695}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);margin:0;font-variant-numeric:tabular-nums}
+main{width:min(1260px,95%);margin:auto;padding:25px 0 42px}h1,h2,h3,p{margin:0}h1{font-size:29px}h2{font-size:20px}h3{font-size:15px}p{color:var(--muted)}a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+header,.row,nav,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}header,.row{justify-content:space-between}
+small,footer,aside{color:var(--muted);font-size:13px}header{padding:0 4px 16px}nav,.row a{font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}section,article{background:white;border-radius:14px;padding:20px 22px;border:1px solid var(--line)}section{margin-top:14px}
+article:first-child{background:#11493f;color:white}article:first-child p,article:first-child small{color:#d1ebe4}
+article strong{display:block;font-size:clamp(22px,2.2vw,34px);font-weight:650;line-height:1.32;margin:6px 0;white-space:nowrap}
+.note{background:#e4f3ee;color:#09594e;padding:12px 16px;border-radius:8px;font-size:14px;margin:14px 0 0}
+.legend{padding:7px 0 10px;color:var(--muted);font-size:13px}
+.prepare{background:#a982b8}.draw{background:#168675}.review{background:#5684b7}.pick{background:#d87937}.sheet{background:#344957}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.track,.ticks{display:grid;grid-template-columns:76px auto;align-items:center;font-size:12px;color:var(--muted);height:23px}
+.lane{position:relative;height:17px;background:repeating-linear-gradient(to right,#dae3e6 0px,#dae3e6 1px,#f1f5f7 1px,#f1f5f7 16.6666667%);border-radius:3px}
+.tick{display:flex;justify-content:space-between}.lane button{position:absolute;top:0;height:100%;border:0;min-width:2px;border-right:1px solid white;border-radius:3px;cursor:pointer;padding:0}
+.lane button:hover,.lane button:focus{z-index:2;outline:2px solid #153549}
+#tooltip{min-height:28px;padding:5px 0;color:var(--ink);font-size:14px}.scroll{overflow:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}
+th,td{padding:10px 11px;border-bottom:1px solid #e9eef0}th{font-weight:500;font-size:13px;background:#eff4f6;color:#3c5865;position:sticky;top:0;z-index:1}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f0f9f6}
+a.cta{background:var(--green);color:white;border-radius:8px;padding:8px 13px;text-decoration:none}
+.bad,.ok{display:inline-block;border-radius:5px;padding:2px 7px;font-weight:600;font-size:12px}.bad{background:#fff0e3;color:var(--amber)}.ok{background:#e6f3ec;color:var(--green)}
+select{border:1px solid #c8d6da;background:white;border-radius:6px;padding:7px 12px;font:inherit;color:var(--ink)}
+#targets{max-height:520px}#targets td:first-child{position:sticky;left:0;background:white}footer{padding:14px 4px}.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin-top:10px}.split article{background:#f6f8fa;color:var(--ink);padding:14px 17px;border:0}.split article p{color:var(--muted);font-size:14px}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}section,article{padding:15px}}
+@media(max-width:650px){h1{font-size:22px}h2{font-size:18px}.cards{gap:7px}.cards article{padding:12px 10px}.cards p,.cards small{font-size:12px}section{padding:13px 11px}.split{grid-template-columns:1fr;gap:7px}.legend{gap:6px 10px}.track,.ticks{grid-template-columns:53px auto}.tick span:nth-child(even){display:none}select{font-size:13px;max-width:100%}main{width:96%}}
+</style>
+<main><header><div><h1>表情包实验 · 生图与评审耗时</h1><p id="date"></p></div><nav><a href="index.html" class="cta">逐版看图 ↗</a><a href="overview.png">拼图总览</a><a href="timing.csv" download>全部事件 CSV</a></nav></header>
+<div id="cards" class="cards"></div><div class="note" id="summary"></div>
+<section><div class="row"><h2>并行时间线</h2><small>从首个锚点开画计时，向左包含外观描述</small></div>
+<div class="legend"><span><b class="prepare"></b>外观描述</span><span><b class="draw"></b>生图与抠图</span><span><b class="review"></b>看图评审与纠错</span><span><b class="pick"></b>五版择优</span><span><b class="sheet"></b>拼图</span></div>
+<div id="timeline"></div><div id="tooltip">悬停查看任务，点按色块可打开对应角色与表情。</div>
+<div id="milestones" class="scroll"></div><p id="usage" class="hint"></p></section>
+<section><div class="row"><h2>一张图要等多久</h2><a href="stages.csv" download>分步骤统计 CSV</a></div><div class="split" id="latencies"></div>
+<div class="scroll" id="stages"></div><p class="hint">执行耗时不含排队。评审按有效结论计次，包括存疑，技术异常单列。看图调用和可能触发的纯文本纠错已包含在对应任务中。ComfyUI 时间来自工作流执行起止事件，含生成与抠图。P90 采用升序排列第 ⌈0.9 × 次数⌉ 个值。</p>
+</section>
+<section><div class="row"><h2>每个角色的生成进度</h2><a href="people.csv" download>分角色 CSV</a></div><div id="per" class="scroll"></div><p class="hint">表情首版出齐用时从锚点确定算起，包含与其他角色交替生图的等待。整组用时从该角色首版锚点开画到拼图完成，各组可重叠。点角色名进入逐版记录。</p></section>
+<section><div class="row"><h2>表情在哪一版通过</h2><small>不含中性锚点</small></div><div class="scroll" id="versions"></div><p id="policy"></p><p class="hint">第 2、3 版只改局部提示词。第 4、5 版继续局部修改，两版共用同一个新 seed。只有连续驳回的目标才会进入后续版本，各版样本不同，不能直接用通过率比较随机种子的优劣。</p></section>
+<section><div class="row"><h2>每个目标的实际耗时</h2><a href="targets.csv" download>目标与种子 CSV</a></div>
+<div class="row"><nav><select aria-label="角色" id="person"><option value="">所有角色</option></select><select aria-label="状态" id="filter"><option value="all">所有目标</option><option value="failed">择优未通过</option><option value="seed">换过 seed</option><option value="base">首版通过</option><option value="anchor">中性锚点</option></select></nav><small id="count"></small></div>
+<div id="targets" class="scroll"></div><p class="hint">按任务发布至最终结论耗时从长到短排列，单位为秒。首版开画至结论剔除了初次生图排队。排队包括等待工作槽位，退避是驳回或异常后的调度等待。每个目标的重试、存疑、纠错和择优时间都已计入。点目标查看对应版本、局部修改和择优理由。</p></section>
+<footer>FLUX.2 Klein 9B FP8　·　1 路生图，8 路并行评审　·　不含导出网页与压缩用时</footer></main>
+<script>
+const data=/*DATA*/;
+const safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;');
+const s=data.summary, $=id=>document.getElementById(id), num=(x,n=1)=>x==null?'—':x.toFixed(n),pct=(x,y)=>y?num(x/y*100)+'%':'—';
+const time=x=>x==null?'—':(x<0?'−':'')+Math.floor(Math.round(Math.abs(x))/60)+'分'+String(Math.round(Math.abs(x))%60).padStart(2,'0')+'秒';
+const sec=x=>x==null?'—':num(x,2)+' 秒';
+const table=(id,headers,rows)=>$(id).innerHTML='<table><thead><tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const jump=(pid,k='neutral')=>'index.html#'+Number(pid.slice(1))+'/'+k;
+$('date').textContent=s.start.slice(0,-4)+' 至 '+s.end.slice(11,-4)+'　北京时间'+(s.final?'':' · 统计中');
+$('cards').innerHTML=[['首张开画 → 最后拼图',time(s.elapsed),'含评审、等待、返工和择优'],['单张首版表情生成',sec(s.firstPrompt?.avg),'定稿首版 · '+s.firstPrompt?.n+' 次'],['平均交付间隔',s.final?sec(s.elapsed/s.exprCount):'统计中','整批耗时 ÷ '+s.exprCount+' 个表情'],['表情通过',s.passed+' / '+s.exprCount,'首版通过 '+data.revision[0].passed+' · 未通过 '+(s.exprCount-s.passed)+'']].map(x=>'<article><p>'+x[0]+'</p><strong>'+x[1]+'</strong><small>'+x[2]+'</small></article>').join('');
+$('summary').textContent='共生成 '+s.renders+' 张候选图，其中锚点 '+s.anchors+' 张、表情 '+s.expressions+' 张。共执行 '+s.reviewCalls+' 次评审任务，其中存疑 '+s.unsure+' 次、技术异常 '+s.reviewErrors+' 次。未通过的锚点有 '+s.anchorMiss+' 个。';
+const types={prepare:'外观描述',draw:'生成',review:'评审',pick:'择优',sheet:'拼图'},threads=['prepare_0','draw_0',...Array.from({length:s.configured},(_,i)=>'review_'+i),'sheet_0'];
+const from=s.prepStart, range=s.elapsed-from;
+$('timeline').innerHTML='<div class="ticks"><span></span><div class="tick">'+Array.from({length:7},(_,i)=>'<span>'+time(from+i*range/6)+'</span>').join('')+'</div></div>';
+for(let thread of threads){
+ const track=document.createElement('div');track.className='track';
+ track.innerHTML='<span>'+({prepare_0:'描述',draw_0:'生图',sheet_0:'拼图'}[thread]||'评审 '+(+thread.split('_')[1]+1))+'</span><div class="lane"></div>';
+ for(let [worker,t,length,stage,caption,who,result,v,pid,k] of data.segments){
+  if(worker!==thread)continue;
+  let b=document.createElement('button');b.className=stage;b.style.left=((t-from)/range*100)+'%';b.style.width=(length/range*100)+'%';
+  const label=[time(t),who,caption,types[stage],result,sec(length)].join('　');
+  b.setAttribute('aria-label',label);b.onmouseenter=b.onfocus=()=>{$('tooltip').textContent=label};
+  b.onclick=()=>{location.href=jump(pid,k==='sheet'?'neutral':k)};track.lastChild.append(b)
+ }$('timeline').append(track)
+}
+table('milestones',['里程碑','首张开画前','首张拼图完成','表情首版出齐','最后一次生图完成','全部拼图完成','最后生图后的收尾'],[['历时',time(s.setup),time(s.firstComplete),time(s.firstPass),time(s.lastDraw),time(s.elapsed),time(s.elapsed-s.lastDraw)]]);
+$('usage').textContent=(s.hasLaunch?'从启动运行命令算起共 ':'从首个准备任务算起共 ')+time(s.launchSpan)+'。生图通道工作时间占 '+pct(s.lane,1)+'，评审和择优平均同时运行 '+num(s.rvConcurrency,2)+' 项，峰值 '+s.peak+' 项。首版表情纯生成累计 '+time(s.firstDraws)+'。生图通道占用按任务执行时间计算，不等同于显卡利用率。';
+$('latencies').innerHTML='<article><h3>锚点 · 从首版开画到最终结论</h3><p>平均 '+sec(s.anchorLatency?.avg)+'，中位数 '+sec(s.anchorLatency?.mid)+'。单个角色从锚点开画到最后拼图平均 '+time(s.personLatency?.avg)+'。</p></article><article><h3>表情 · 从首版开画到最终结论</h3><p>平均 '+sec(s.exprLatency?.avg)+'，中位数 '+sec(s.exprLatency?.mid)+'。加上首版开画前的排队，平均 '+sec(s.exprFull?.avg)+'。其中生图、评审和择优累计执行平均 '+sec(s.exprService?.avg)+'。多张并行，平均交付间隔会更短。</p></article>';
+table('stages',['步骤','次数','平均秒','中位秒','P90 秒','累计秒'],data.steps.map(r=>[r.label,r.n,...[r.avg,r.mid,r.p90,r.total].map(n=>num(n,2))]));
+table('per',['角色','锚点版数','锚点耗时','首版出齐','表情出图次数','首版通过','换 seed','最终通过','整组用时','拼图'],data.people.map(r=>['<a href="'+jump(r.pid)+'">'+safe(r.name)+'</a>',r.anchor,time(r.anchorSec),time(r.firstSpan),r.total,r.once,r.switched,r.passed+' / 15',time(r.duration),r.sheet?'<a href="'+r.sheet+'">原图 ↗</a>':'—']));
+table('versions',['版次','种子策略','生成数','通过','驳回','当版通过率','生图累计秒','评审累计秒','排队累计秒'],data.revision.map(r=>['V'+r.v,r.group,r.n,r.passed,r.failed,pct(r.passed,r.n),num(r.draw),num(r.review),num(r.wait)]));
+$('policy').textContent='首版后，'+s.fixed+' 个表情在原 seed 下通过。另有 '+s.changed+' 个表情进入换 seed 阶段，其中 '+s.newpass+' 个通过，'+(s.changed-s.newpass)+' 个择优保留并标注未通过。';
+for(let r of data.people)$('person').add(new Option(r.name,r.pid));
+function show(){
+ const f=$('filter').value,p=$('person').value;
+ const rows=data.targets.filter(r=>(!p||r.pid===p)&&({all:true,anchor:r.kind==='neutral',base:r.n===1,failed:r.status==='未通过',seed:r.n>=4})[f]).sort((a,b)=>b.released-a.released)
+ $('count').textContent=rows.length+' 个目标';
+ table('targets',['角色 · 目标','结果','版本数','选用','生成','评审','择优','排队','退避','开画至结论','发布至结论'],rows.map(r=>['<a href="'+jump(r.pid,r.kind)+'">'+safe(r.name)+' · '+r.label+'</a>','<span class="'+(r.status==='通过'?'ok':'bad')+'">'+r.status+'</span>',r.n,'V'+r.selected,...[r.gen,r.review,r.pick,r.queue,r.cool,r.latency,r.released].map(n=>num(n))]));
+}
+$('filter').onchange=$('person').onchange=show;show();
+</script></html>
