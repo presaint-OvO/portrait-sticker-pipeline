@@ -1,0 +1,29 @@
+{
+  "source": "presaint-OvO/portrait-sticker-gated",
+  "commit": "b69528baed254603e18138e1b0e6b9f4a365de43",
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "files": {
+    "judge.py": "5f0b47f291c92955f55d0db0d46298cfad92712a4b7088da9304b0b0dea1096d",
+    "rules/anchor.md": "d10d6d8231101289ff11f9dcea5528e43220765d3aa2f18db8599633b4dc1680",
+    "rules/changelog.md": "59626ef0962598c35f923d7aac66c5f47ebf21c88ee52fb8ed87bcd0f20ac80a",
+    "rules/emotions/angry.json": "a711bafdf73c4bcd5a3dd89b12ca8546bc9c9f78268515d1df77507be00789c7",
+    "rules/emotions/confused.json": "d44cdb0e049d0f9a24546db8d3b4aa8459c4d1ebbf52ecb5672508937f4effa1",
+    "rules/emotions/crying.json": "74dac25fef56702b2612b8335708e6764adf4f3d592c7e25b41a39fe010eeec0",
+    "rules/emotions/emotionally_touched.json": "582cfe9e51e29be0b50f0be13b1f78bb3d8992f2dc699cb2c28f4c2c6ced87a4",
+    "rules/emotions/excited.json": "e9e7b8a60e7aec640440be85a59d3a34ee98f8f4ffeb6bc34bf282605021cb9f",
+    "rules/emotions/frightened.json": "308d83af448eb473fc17786e4ccbcd821669c18837694e975dc28a67252efbf2",
+    "rules/emotions/happy.json": "164a3b63b5fda9d7b76eafba19e39482ca4460625272f49aa0e93dd5d3f77e44",
+    "rules/emotions/kissing.json": "cde4b13b3c311017ab11a776de0735d1da17024e4b88ab6688afc65cb39f8d35",
+    "rules/emotions/loving.json": "bf3621247934c741141597ab0ee2610f5323bd047a7a7318ab06961431892ed5",
+    "rules/emotions/proud.json": "a75c1a7fb721da3cf0cd48396b55c4b00899e978e63a944bd5f0fcbbf739c6c5",
+    "rules/emotions/shy.json": "d3acf4de32c237fab19c152e44aaa11b122c90650a6967d88413b251ca0a6593",
+    "rules/emotions/surprised.json": "ada641ac172e035857d4abb9324c9128b47250a0703f16b854441355499bcfd2",
+    "rules/emotions/thinking.json": "e538e657d3b37b993952071be3cdf0b20d8bd9da432864aeb5d0fb766414ec76",
+    "rules/emotions/tired.json": "11af87a94f003dd9edd7c1a588a941bd0a6a757f35cc77718eea220e5de9b7e9",
+    "rules/emotions/upset.json": "99c62e172a1ac0b930978b908ec4cc7c675cda76f4fbfcd2c098569538a2f5c8",
+    "rules/expression.md": "24b71412bcf01a6be152f6f6cb373c7c617288af0db918c09db72f5c1fb25044",
+    "rules/global.json": "ac419c90ce03aa862075fb398bbbdc1ffe3a6e457435b1a9078c96d3216eb488",
+    "rules/learned.json": "d0e0b284ee9cb827e8f6764673d482fefbdf46df19c6b396c532b789558e2dd6",
+    "patches.py": "e98e2830e37159edd785368bc772cc1bb6a88883bcd940884959073bf25a7c3e"
+  }
+}

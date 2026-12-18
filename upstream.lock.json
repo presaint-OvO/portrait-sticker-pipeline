@@ -1,0 +1,21 @@
+{
+  "portrait-sticker-gated": {
+    "repo": "https://github.com/presaint-OvO/portrait-sticker-gated",
+    "commit": "b69528baed254603e18138e1b0e6b9f4a365de43",
+    "last_seen_origin_main": "4a50038d7491f1398fd34a89308179464406b9d2"
+  },
+  "portrait-sticker-qa": {
+    "repo": "https://github.com/presaint-OvO/portrait-sticker-qa",
+    "commit": "616210bd58247060934ac398522ab55e9e9c0d0a",
+    "last_seen_origin_main": "d4fbd2382d58dcd9e67719fabdb5173fa57fc62a"
+  },
+  "sticker-prompt-lab": {
+    "repo": "https://github.com/presaint-OvO/sticker-prompt-lab",
+    "commit": "3ae14d0ee6cc737d7fa689c12709f09daa6d7f9a",
+    "last_seen_origin_main": "3ae14d0ee6cc737d7fa689c12709f09daa6d7f9a"
+  },
+  "ComfyUI": {
+    "repo": "https://github.com/Comfy-Org/ComfyUI.git",
+    "commit": "fdeffc249c0d2758f3c10c9f999294f40a6e20dc"
+  }
+}

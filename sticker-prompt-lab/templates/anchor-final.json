@@ -1,0 +1,27 @@
+{
+  "phase": "anchor",
+  "version": "W6E",
+  "status": "final",
+  "source": "anchor-trials/08",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "settings": {
+    "max_new_tokens": 125,
+    "do_sample": false,
+    "max_side": 640
+  },
+  "description_slot": "{person}",
+  "join": "<entire match>. <appearance description>",
+  "skin_prefix": {
+    "request": "Describe only the skin color visible on the middle of the person's lit cheek. Ignore the hair and the shaded side of the face. In the form \"A person with ___ skin.\" give the closest normal daylight color an illustrator would use for that cheek. Use a color term only. No other details.",
+    "prefix_pattern": "^A person with ([^.,]{2,54}?) skin\\b",
+    "flags": "IGNORECASE",
+    "missing_prefix": "skip_and_report"
+  },
+  "appearance": {
+    "mode": "new_description",
+    "request": "Write a concise English caption of the photographed head and neckline for an illustrator. Describe the hairline, hairstyle and color, eyes and facial hair. Include clearly visible worn items on the head and face, keeping their original position and coverage. Describe the color and pattern of the top, tracing the collar edges and opening. Stop at the collar. Omit pose, gestures, expression, mouth, objects in front of the person, equipment, guesses and absent features. 45 words, caption only."
+  },
+  "neutral_prompt": "{person} Shade the face, ears and neck to match the warmth and depth of the lit cheek in photo 1. Trace the exact head covering, visible forehead, hairline, exposed scalp and part from photo 1. Match the photographed length and density. Keep cropped hair close to the scalp and preserve open temples and sparse areas. Follow the continuous crown contour in the photo and leave all space beyond it clear. Keep the small details visible beside the face, in their original positions. Keep each visible accessory in place, including thin frames. Follow the exact collar and opening, garment layers, shoulder straps and colors from photo 1. Leave the clothing clear of foreground objects and equipment. Finally make a soft anime chibi bust with a very large round head, short neck and tiny tucked shoulders. Close the bottom immediately beneath the collar in one smooth shallow arc. Image 2 supplies delicate ink and soft shading technique only. Use the shapes and colors of photo 1 throughout. Keep the person's age and iris color. Bright layered eyes, relaxed brows. A single short level stroke forms the entire closed mouth on clear skin. Fit the entire silhouette inside a continuous white die-cut rim with white margin on all sides. Faint shadow on completely blank white. The sticker is a single portrait, free of lettering, captions and extra marks.",
+  "neutral_prompt_sha256": "6ebc24ca46feade3f86c1b75e58b72bb82295fd75767c3d25faec2fe9aae6c94"
+}

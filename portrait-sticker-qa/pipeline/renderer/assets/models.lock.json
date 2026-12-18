@@ -1,0 +1,34 @@
+[
+  {
+    "repo": "black-forest-labs/FLUX.2-klein-9b-fp8",
+    "revision": "4d7225e69b516f7dc74779d1f6602abbe6ab4647",
+    "path": "flux-2-klein-9b-fp8.safetensors",
+    "destination": "diffusion_models/flux-2-klein-9b-fp8.safetensors",
+    "size": 9433061528,
+    "sha256": "865ba09f5b4c3cbd3468a4bd3acb9fcb2f8740c54317482f0bcd4ed1d3655cee"
+  },
+  {
+    "repo": "Comfy-Org/vae-text-encorder-for-flux-klein-9b",
+    "revision": "1138ce884c8e977cdacacbe779784fec4426bb3f",
+    "path": "split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors",
+    "destination": "text_encoders/qwen_3_8b_fp8mixed.safetensors",
+    "size": 8664848742,
+    "sha256": "abad16806e0cbabc54e0325d6565847443fe396d5f0be38bb3cd3fe75a1201d6"
+  },
+  {
+    "repo": "Comfy-Org/Flux-2-Klein-4B",
+    "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+    "path": "split_files/vae/flux2-vae.safetensors",
+    "destination": "vae/flux2-vae.safetensors",
+    "size": 336211292,
+    "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+  },
+  {
+    "repo": "Comfy-Org/BiRefNet",
+    "revision": "884af709e9b795d89dafbf97f29c8d6a2386f5c6",
+    "path": "background_removal/birefnet.safetensors",
+    "destination": "background_removal/birefnet.safetensors",
+    "size": 444473596,
+    "sha256": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
+  }
+]
