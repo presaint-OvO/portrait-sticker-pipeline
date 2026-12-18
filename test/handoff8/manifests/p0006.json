@@ -1,0 +1,72 @@
+{
+  "pid": "p0006",
+  "source_sha256": "6d75ad8d5f471e8d364c0d11a083b0e87d4c4f81662802a07054a7fc0c39004b",
+  "photo_sha256": "2e95786d51d253feaf891a6da3061fb88eb7edcaf2ef86d92452b78f1c6d02b9",
+  "anchor_sha256": "ee4d0a9cb9b3f68f42d3a77f0397eca2df470fc71ebc1272234b30c619548d28",
+  "anchor_version": 1,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 2,
+      "sha256": "5c1f375691aeb8e431863bbe9466355a344279f374310ff24703f946f2bc46fc"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "37b56d4ead9412164d92b25b440d84a021915ccabab5331bf9fec7faf453832d"
+    },
+    "angry": {
+      "version": 1,
+      "sha256": "2ab420b7705355c32900888aa3fafab8c6187bf067e83abe2f03f569379353ef"
+    },
+    "loving": {
+      "version": 3,
+      "sha256": "ac8e58e1d2b0de6724e8fff09f45cacb65143e1c283db399736e401248e87277"
+    },
+    "shy": {
+      "version": 1,
+      "sha256": "9048c33f0088e8cce1ab0c497b426975f19b346e107d29209552546ed025b230"
+    },
+    "surprised": {
+      "version": 1,
+      "sha256": "8e3518cd802e8dbc9bad78c194381ea3fd501547908666836c01e61f6bb32cc9"
+    },
+    "confused": {
+      "version": 1,
+      "sha256": "8570b9219ee9a12b2d4ce4447d19dccdc3ea25da85bc3e842317c4c673a762cb"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "de4b7dc19d22282b00f6343cd728a43e44121307a5a40e9ae888bae1ed46951c"
+    },
+    "proud": {
+      "version": 5,
+      "sha256": "d5cbb07463f357925d96261b56782818c4671e732c7d7fe0f6dd38b48730745e"
+    },
+    "emotionally_touched": {
+      "version": 1,
+      "sha256": "9f8778c8d3c3a6e78f24e02c3eabce7fdedb4349006bd168c4d3016815a72471"
+    },
+    "kissing": {
+      "version": 1,
+      "sha256": "dcc9d668d1e81ca73409f0c27f797318bcab99476a8ebd0303c2ad7f08f5dd88"
+    },
+    "upset": {
+      "version": 1,
+      "sha256": "0b4e4398b097fba81f66f5f54a846cd05122179aa4e818a5ea723c3275d3608b"
+    },
+    "thinking": {
+      "version": 1,
+      "sha256": "3b0e7e39cf9645a6f579b3a4174042fa72d02651b55cbbc050d8ca7438677db4"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "31b22d6cde5f2e69e00b388491ee9a9a6559f28bd40854f4cc9a1478f6f108ba"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "cc954c875049ea82412d1e3f1e2a2a84f026f91759cbc979f9dcee1eed8a0294"
+    }
+  },
+  "sheet_sha256": "02733e843aadb9762df878db02db99ae2979f90c9d4b1f8258bcfdf0517e16e0"
+}

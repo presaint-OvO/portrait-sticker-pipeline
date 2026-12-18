@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. Sunlit, natural hairline with soft, tousled dark brown hair in a side braid. Light gray hoodie with white collar and zipper, open at the neck. Visible white undershirt. No facial hair.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "Sunlit, natural hairline with soft, tousled dark brown hair in a side braid. Light gray hoodie with white collar and zipper, open at the neck. Visible white undershirt. No facial hair.",
+  "framing": {
+    "method": "face",
+    "box": [
+      0,
+      0,
+      736,
+      961
+    ]
+  },
+  "source_sha256": "6d75ad8d5f471e8d364c0d11a083b0e87d4c4f81662802a07054a7fc0c39004b"
+}

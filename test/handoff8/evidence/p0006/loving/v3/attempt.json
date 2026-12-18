@@ -1,0 +1,20 @@
+{
+  "kind": "loving",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Playfully wink the eye on the viewer's right into a smooth upward curve and keep the opposite eye round, bright and fully open. Gently raise both cheeks with a hint of peach blush. The closed mouth makes a short sweet upward curve. Draw two tiny separate rose-pink hearts, one smaller than the other, rising only in the empty white margin beyond the winking side. Leave the opposite margin plain. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Each outside symbol fits within one iris diameter, well clear of the person. Give each a clearly visible thick solid white sticker rim outside its entire colored outline and soft shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "6d75ad8d5f471e8d364c0d11a083b0e87d4c4f81662802a07054a7fc0c39004b",
+  "anchor_sha256": "ee4d0a9cb9b3f68f42d3a77f0397eca2df470fc71ebc1272234b30c619548d28",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 3,
+  "seed": 822444379945758,
+  "fingerprint": "58354297e82072ff258afcedb6561bdeb298b6b0a4a2bcb4440914eba5494e98",
+  "namespace": "55b701fa25ce4ee792da",
+  "reference_sha256": "ee4d0a9cb9b3f68f42d3a77f0397eca2df470fc71ebc1272234b30c619548d28",
+  "output_sha256": "ac8e58e1d2b0de6724e8fff09f45cacb65143e1c283db399736e401248e87277",
+  "generation_evidence_sha256": "594ca8caa4559b9bb4b0bfa617c30b0c5304e14ba05a1a36e85575db62d4bfec",
+  "cutout_evidence_sha256": "665dc5fdc9084810d3ed14ab56ab66e7950dc9224014864176dc43eadc5e0a9d",
+  "finished_at": "2026-12-18T09:59:55+00:00"
+}
