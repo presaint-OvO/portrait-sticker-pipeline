@@ -1,0 +1,329 @@
+{
+  "status": "success",
+  "fingerprint": "eee3785d43c008fa6757d83c0486fc2e5d023f68d163ac684c5e70abebe985b7",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "psqa/gated/1b7de921c146464eb38d/reference.png"
+      }
+    },
+    "2": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "flux-2-klein-9b-fp8.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_3_8b_fp8mixed.safetensors",
+        "type": "flux2",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "flux2-vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "A person with light skin. Short, dark brown layered bob with widely separated wisps exposing most of the forehead and neck-length ends flipping outward on both sides. Hairline is clean, no visible hairline. Eyes are light brown, soft gaze. Worn pearl necklace with pink and white beads. White lace top with red text \"Está Cerra\" on the chest. Plain round neckline without straps. Shade the face, ears and neck to match the warmth and depth of the lit cheek in photo 1. Trace the exact head covering, visible forehead, hairline, exposed scalp and part from photo 1. Match the photographed length and density. Keep cropped hair close to the scalp and preserve open temples and sparse areas. Follow the continuous crown contour in the photo and leave all space beyond it clear. Keep the small details visible beside the face, in their original positions. Keep each visible accessory in place, including thin frames. Follow the exact collar and opening, garment layers, shoulder straps and colors from photo 1. Leave the clothing clear of foreground objects and equipment. Finally make a soft anime chibi bust with a very large round head, short neck and tiny tucked shoulders. Close the bottom immediately beneath the collar in one smooth shallow arc. Image 2 supplies delicate ink and soft shading technique only. Use the shapes and colors of photo 1 throughout. Keep the person's age and iris color. Bright layered eyes, relaxed brows. A single short level stroke forms the entire closed mouth on clear skin. Fit the entire silhouette inside a continuous white die-cut rim with white margin on all sides. Faint shadow on completely blank white. The sticker is a single portrait, free of lettering, captions and extra marks."
+      }
+    },
+    "6": {
+      "class_type": "ConditioningZeroOut",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ]
+      }
+    },
+    "7": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "1",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "8": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "5",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "9": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "6",
+          0
+        ],
+        "latent": [
+          "7",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "CFGGuider",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "positive": [
+          "23",
+          0
+        ],
+        "negative": [
+          "24",
+          0
+        ],
+        "cfg": 1.0
+      }
+    },
+    "11": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 32141977103335
+      }
+    },
+    "12": {
+      "class_type": "KSamplerSelect",
+      "inputs": {
+        "sampler_name": "euler"
+      }
+    },
+    "13": {
+      "class_type": "Flux2Scheduler",
+      "inputs": {
+        "steps": 4,
+        "width": 768,
+        "height": 768
+      }
+    },
+    "14": {
+      "class_type": "EmptyFlux2LatentImage",
+      "inputs": {
+        "width": 768,
+        "height": 768,
+        "batch_size": 1
+      }
+    },
+    "15": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "11",
+          0
+        ],
+        "guider": [
+          "10",
+          0
+        ],
+        "sampler": [
+          "12",
+          0
+        ],
+        "sigmas": [
+          "13",
+          0
+        ],
+        "latent_image": [
+          "14",
+          0
+        ]
+      }
+    },
+    "16": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "15",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "17": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "16",
+          0
+        ],
+        "filename_prefix": "psqa/gated/1b7de921c146464eb38d/generated"
+      }
+    },
+    "21": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "psqa/gated/1b7de921c146464eb38d/style.png"
+      }
+    },
+    "22": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "21",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "23": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "8",
+          0
+        ],
+        "latent": [
+          "22",
+          0
+        ]
+      }
+    },
+    "24": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "9",
+          0
+        ],
+        "latent": [
+          "22",
+          0
+        ]
+      }
+    },
+    "cut_2": {
+      "class_type": "LoadBackgroundRemovalModel",
+      "inputs": {
+        "bg_removal_name": "birefnet.safetensors"
+      }
+    },
+    "cut_3": {
+      "class_type": "RemoveBackground",
+      "inputs": {
+        "bg_removal_model": [
+          "cut_2",
+          0
+        ],
+        "image": [
+          "16",
+          0
+        ],
+        "resolution": 1024
+      }
+    },
+    "cut_4": {
+      "class_type": "InvertMask",
+      "inputs": {
+        "mask": [
+          "cut_3",
+          0
+        ]
+      }
+    },
+    "cut_5": {
+      "class_type": "JoinImageWithAlpha",
+      "inputs": {
+        "image": [
+          "16",
+          0
+        ],
+        "alpha": [
+          "cut_4",
+          0
+        ]
+      }
+    },
+    "cut_6": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "cut_5",
+          0
+        ],
+        "filename_prefix": "psqa/gated/1b7de921c146464eb38d/cutout"
+      }
+    }
+  },
+  "prefix": "psqa/gated/1b7de921c146464eb38d/cutout",
+  "prompt_id": "c17af1a7-bb2b-4e37-a4ca-01fc2a0cb1c8",
+  "submitted_at": "2026-12-18T09:55:25+00:00",
+  "events": [
+    [
+      "execution_start",
+      {
+        "prompt_id": "c17af1a7-bb2b-4e37-a4ca-01fc2a0cb1c8",
+        "timestamp": 1797587726315
+      }
+    ],
+    [
+      "execution_cached",
+      {
+        "nodes": [
+          "2",
+          "3",
+          "4",
+          "12",
+          "13",
+          "14",
+          "cut_2"
+        ],
+        "prompt_id": "c17af1a7-bb2b-4e37-a4ca-01fc2a0cb1c8",
+        "timestamp": 1797587726333
+      }
+    ],
+    [
+      "execution_success",
+      {
+        "prompt_id": "c17af1a7-bb2b-4e37-a4ca-01fc2a0cb1c8",
+        "timestamp": 1797587730036
+      }
+    ]
+  ],
+  "finished_at": "2026-12-18T09:55:30+00:00",
+  "output": {
+    "filename": "cutout_00001_.png",
+    "subfolder": "psqa\\gated\\1b7de921c146464eb38d",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 768,
+      "height": 768
+    }
+  },
+  "output_sha256": "40bb463554d276e115481d6131a7085a091517fe35cdccc4d57e6d3ba320690e"
+}

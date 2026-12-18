@@ -1,0 +1,20 @@
+{
+  "kind": "proud",
+  "prompt": "Make a local expression edit only. Trace the original sticker silhouette exactly from the cropped shoulders down to its continuous white bottom border. Change only the eyes, eyebrows, cheeks and tiny mouth, plus the specified marks in the white margin. Make the character quietly smug, one eyebrow slightly higher. Give both eyes a relaxed half-lidded forward gaze with each iris centered horizontally in its eye. Turn one end of a short closed smile upward just a little more than the other for a playful self-satisfied smirk. Keep the brow center smooth. In the white space to the right of the head add a pair of tiny flat yellow four-point glints with concave sides and unbroken pale yellow fill. Outline each in muted gold, then thick white. One glint sits just above and to the right of its twin. Keep the left margin empty. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Both glints are the same size, each smaller than one iris, well clear of the person. Give each a thick opaque white sticker rim visibly separating gold from gray shadow fully surrounding the gold outline free of detached gray fragments and soft gray shadow. Keep the same original sticker, face shape, iris color, skin tone, hair, age, head size, pose, accessories, fine lines and crop. Copy the entire outfit and every printed letter, word and graphic in place. Preserve all original foreground contours and translucent colors edge to edge. The chin stays dry. Keep the white background.",
+  "source_sha256": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3",
+  "anchor_sha256": "1747e4e85bc6294eec88d0066dd7a728d061dc1ec4d3cf2185c64a54ebe812b6",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 4,
+  "seed": 43631846188363,
+  "fingerprint": "4501ef96c69305ec219066b1654e1c4b4b33d9989fcfbad39f3826c86da32524",
+  "namespace": "3dbb3edd999247e1a339",
+  "reference_sha256": "1747e4e85bc6294eec88d0066dd7a728d061dc1ec4d3cf2185c64a54ebe812b6",
+  "output_sha256": "8ed69fdc5b09c8a7d535bc3f9e6f5ed5dceb42a6cd107f66bc8f69812dead0ef",
+  "generation_evidence_sha256": "81c53980672ee2dd7bddda111e7e60d5d4394a0dcd69683561c6307dfe1a54f3",
+  "cutout_evidence_sha256": "834f19ad6995d96dac5bf5711ac2faafcc5cd04a923dcdacbd018fa4ec440f5f",
+  "finished_at": "2026-12-18T10:04:45+00:00"
+}

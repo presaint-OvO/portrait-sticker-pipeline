@@ -1,0 +1,29 @@
+{
+  "kind": "neutral",
+  "prompt": "A person with light skin. Short, dark brown layered bob with sparse see-through bangs and distinctly outward-curled nape ends. Hairline is clean, no visible hairline. Eyes are light brown, soft gaze. Worn pearl necklace with pink and white beads. White lace top with red text \"Está Cerra\" on the chest. Plain round neckline without straps. Shade the face, ears and neck to match the warmth and depth of the lit cheek in photo 1. Trace the exact head covering, visible forehead, hairline, exposed scalp and part from photo 1. Match the photographed length and density. Keep cropped hair close to the scalp and preserve open temples and sparse areas. Follow the continuous crown contour in the photo and leave all space beyond it clear. Keep the small details visible beside the face, in their original positions. Keep each visible accessory in place, including thin frames. Follow the exact collar and opening, garment layers, shoulder straps and colors from photo 1. Leave the clothing clear of foreground objects and equipment. Finally make a soft anime chibi bust with a very large round head, short neck and tiny tucked shoulders. Close the bottom immediately beneath the collar in one smooth shallow arc. Image 2 supplies delicate ink and soft shading technique only. Use the shapes and colors of photo 1 throughout. Keep the person's age and iris color. Bright layered eyes, relaxed brows. A single short level stroke forms the entire closed mouth on clear skin. Fit the entire silhouette inside a continuous white die-cut rim with white margin on all sides. Faint shadow on completely blank white. The sticker is a single portrait, free of lettering, captions and extra marks.",
+  "source_sha256": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3",
+  "anchor_sha256": null,
+  "style_sha256": "fbb4127177c0bd89a73066d295c105931b89b79d891c7046964b893e366f1624",
+  "workflow_sha256": "3807f5c15eb071dc61ab8aaffd0c2184592b674a9cf99b2ad203b37caab5f15d",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 3,
+  "seed": 822444379945758,
+  "fingerprint": "a010d61a726757b38d901a91c2c8431a4d12284a873604c53da7fefe6d22c422",
+  "namespace": "02b199db604f4f7ab9a1",
+  "framing": {
+    "method": "face",
+    "box": [
+      0,
+      83,
+      736,
+      992
+    ]
+  },
+  "reference_sha256": "5dd7fca42457e021b0bb57e07c5ab39b3069ef72eba5d5bb9bd8d4f45b490d27",
+  "output_sha256": "756b7ae542f793f21dc74784d6bd60f8b316b8fe2b0162bc7b254f11e11d7e86",
+  "generation_evidence_sha256": "24025089185cdb4d9866c355f0bdf26715fbbbee8b48fcfc8ba4d1110aff05aa",
+  "cutout_evidence_sha256": "97168dcc455bf2d741e8f01596efbe2e3ce7728962b09376f5c5240480912025",
+  "finished_at": "2026-12-18T09:54:39+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "kissing",
+  "prompt": "Show a tender blown kiss. Relax both brows and close both eyes completely, drawing each lid as a shallow curve dipping gently in the middle. Only edit a pinpoint at the middle of the mouth line. Leave every original shape between the nose and mouth in place as an intact foreground layer. Draw a miniature closed air-kiss mouth below that layer using a single tiny upright double curve centered under the existing upper lip. The lip line must fit inside the original mouth seam. Float exactly one upright pink heart at mouth height beyond the cheek on the viewer’s right, leaving a clear gap of empty background. Lock the entire area between the nose and the mouth: trace the original upper lip edge, copying every existing shape, color and fine hair stroke above and beside it exactly. Keep all bare areas bare. Retain the original chin details, dry and intact. Preserve the original iris color and all existing foreground outlines, colors and translucent tints, edge to edge. Give each outside accent a complete solid white sticker border with a faint shadow. Keep each mark about one iris across in clear space off the hair and face. Keep exactly the same front-facing chibi, head size, skin tone, hairstyle, age, outfit, accessories, fine linework, white cut edge, subtle shadow and crop. Preserve every foreground contour. Keep both hands outside the frame. Copy the entire outfit unchanged, including every printed letter, word and graphic on the fabric in its exact position. Leave plain clothing plain. Keep the background pure white.",
+  "source_sha256": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3",
+  "anchor_sha256": "1747e4e85bc6294eec88d0066dd7a728d061dc1ec4d3cf2185c64a54ebe812b6",
+  "style_sha256": null,
+  "workflow_sha256": "5b145e113738a6cf574d8faa761a89c708d3df91743a2092dae0534d0bd8cfa8",
+  "imaging_sha256": "f4640b993c890c5d233111ffe0ca6fa91d27d4c131f28ca268b935acc8ad55f0",
+  "models_sha256": "d3508b3ffb8cf73ff9e268148913e23a3a6d5b3cce3fe579e896a74ca41e5e85",
+  "mode": "combined",
+  "revision": 1,
+  "seed": 822444379945758,
+  "fingerprint": "d553daa2d08a6c2fcf4f81b15ebd18821606db50ff1eabc55c052c5b10eca832",
+  "namespace": "28c235db287d4972b770",
+  "reference_sha256": "1747e4e85bc6294eec88d0066dd7a728d061dc1ec4d3cf2185c64a54ebe812b6",
+  "output_sha256": "9f7696125574d8e3062f68e2797521762e5daba822fadeb790aa7ef7c5fbbe41",
+  "generation_evidence_sha256": "23bc6b68110f015a8864848efad8c6ccb31747df261608cc8d2969bd9945c453",
+  "cutout_evidence_sha256": "8736434beff1e581ad0a4448df603bdbf7e70d5f13a0147b34e03c9c329ce239",
+  "finished_at": "2026-12-18T10:01:02+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "A person with light skin. Short, dark brown bob with a straight fringe. Hairline is clean, no visible hairline. Eyes are light brown, soft gaze. Worn pearl necklace with pink and white beads. White lace top with red text \"Está Cerra\" on the chest. Collar is high, slightly ruffled.",
+  "skin_response": "A person with light skin.",
+  "appearance_response": "Short, dark brown bob with a straight fringe. Hairline is clean, no visible hairline. Eyes are light brown, soft gaze. Worn pearl necklace with pink and white beads. White lace top with red text \"Está Cerra\" on the chest. Collar is high, slightly ruffled.",
+  "framing": {
+    "method": "face",
+    "box": [
+      0,
+      83,
+      736,
+      992
+    ]
+  },
+  "source_sha256": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3"
+}

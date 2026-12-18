@@ -1,0 +1,81 @@
+{
+  "pid": "p0008",
+  "source_sha256": "8af3fbab89d27831b3969f08be18dc6645cb29b496c7ad280ec8fb8beea8d4d3",
+  "photo_sha256": "21231d1c49c8ea33d89d80b7e2455fd8f6c4a3cde40752c5514b7f6fc604f894",
+  "anchor_sha256": "1747e4e85bc6294eec88d0066dd7a728d061dc1ec4d3cf2185c64a54ebe812b6",
+  "anchor_version": 5,
+  "rules": "3a84b160a3b41ca9cceae8654f64984a302ac6d8dc42a80a1300b284a79e1cf4",
+  "prompts": "ff6bc0600a6652571e086e461834f7c28c8a7598b2e2a1324db5b997fe932a02",
+  "expressions": {
+    "happy": {
+      "version": 2,
+      "sha256": "acbeb7ece785737ebdd74881bb7bdd826a1e800335e8a080b3b08de2fa054c27"
+    },
+    "crying": {
+      "version": 1,
+      "sha256": "3a896ca4ff19b84d40b1897b1ecda70910d07dd843401959063015de7b0612aa"
+    },
+    "angry": {
+      "version": 1,
+      "sha256": "9a6857cfa07fb9ba2cb5ea3a780a7953ab204e2f1821e38a83396d5a4d211282"
+    },
+    "loving": {
+      "version": 1,
+      "sha256": "d62484dcb12a14164ff5cbb306f8bb85ac4695cd919f510f45058ae581b1a6b4"
+    },
+    "shy": {
+      "version": 2,
+      "sha256": "87c89426bbb3276782aedc6ab1c1f413d9e3b90d74121ab74ae4d899cad3c796"
+    },
+    "surprised": {
+      "version": 1,
+      "sha256": "5605fba29340f60a30c5ef012808d90ec04c332822d5f19bbc3a8647b6c942e0"
+    },
+    "confused": {
+      "version": 2,
+      "sha256": "b2277103eb329026ca9b097a74f74292fa5f384e1000781e58bc9c90c55f8953"
+    },
+    "tired": {
+      "version": 1,
+      "sha256": "b8de350baa76becc8bc982c452378ee26ce3977c9e8db8cb506f8b20aa8c61f0"
+    },
+    "proud": {
+      "version": 4,
+      "sha256": "8ed69fdc5b09c8a7d535bc3f9e6f5ed5dceb42a6cd107f66bc8f69812dead0ef"
+    },
+    "emotionally_touched": {
+      "version": 1,
+      "sha256": "d0ccd1b16e6d39cd5890f5de482ebc37e0c65e8dc0d359bb8aed7fd9f4382739"
+    },
+    "kissing": {
+      "version": 2,
+      "sha256": "ccbd6c9baac483c8722fd60ba7c9b6dc2aaa74cd5f7907b686d31e87e5b0b99e"
+    },
+    "upset": {
+      "version": 1,
+      "sha256": "5cc1efad1667ecbe5497835459f2fa532e65978728b28581b01bb06d62c5b73e"
+    },
+    "thinking": {
+      "version": 1,
+      "sha256": "a860dd0f625b493bb556422396b06a6cdf2f68e712e9075f8f08b46dc7332ad6",
+      "status": "未通过",
+      "reason": "未通过 · 脸型、发型、肤色、衣饰及项链与锚点一致，均无眼镜。双眼正视，眼缘完整，收眉配合右手托腮和简短下弧嘴，思考感较自然。相比第2、3版，嘴下无多余短线；第3版上方气泡有缺损，第4、5版压眉更重、外轮廓多出黑线。第1版仍有眉头略显严厉、右上两枚气泡缺少清晰完整的贴纸白边的问题，维持驳回。"
+    },
+    "excited": {
+      "version": 1,
+      "sha256": "d2636c87ff5e01b1ad4d6ad9cf2350bdd5e1257e36aa52ee8044815658d9e0ea"
+    },
+    "frightened": {
+      "version": 1,
+      "sha256": "8908cc143c9d82d49c657d0da4e569fd80561cd97c882c25dfbaf8f8b51a9b8a"
+    }
+  },
+  "anchor_status": "未通过",
+  "anchor_reason": "未通过 · 第5版保留了原图的短发、两侧贴脸发束、白色圆领透纱上衣和红色胸前字样，彩珠与细链叠戴及吊坠也最接近原图，正面姿态自然。仍未通过的主要原因是原图近黑色短发被画成棕色，轻薄碎刘海变成较厚的整束，颈侧外翘发尾变为内扣，嘴角下方的小痣也缺失。",
+  "status": "未通过",
+  "unpassed": [
+    "neutral",
+    "thinking"
+  ],
+  "sheet_sha256": "db6b8f0ba7923084bc6080fe3454999ece56e30a988546a54a5e5be41d41d9d1"
+}
